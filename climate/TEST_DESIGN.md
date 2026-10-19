@@ -1,5 +1,9 @@
 # Test design: weather causes in plantation company reports vs the recorded weather
 
+> Status 19 Oct: the second adversarial review (review/sol_review_pilot_v3.md) found the classification rule
+> below too weak: an anomaly is not harm, the claimed mechanism and timing must match, and the decision rules
+> need numbers. Its additions are listed at the end of that review and are not yet merged here.
+
 Draft for Jim to edit, 19 October 2026. Fixed **before** the full extraction and before any matching to
 rainfall, so the result cannot be shaped after seeing it. Items marked **DECIDE** are research choices that
 need a historian's judgment; the drafted default is in brackets.
@@ -16,8 +20,10 @@ evidence (correspondence, the same company's private records, contemporary criti
 weather: wind, temperature and the timing of rain within a month also matter.
 
 Already known: 1901 was officially dry island-wide (Surveyor-General, Administration Reports 1901, §5:
-Badulla 25 in. and Hakgala 8 in. below average). Weather blamed for 1901 crops is supported. Finer plucking
-peaked in 1901-02, so the years in which weather and management can be told apart are the others.
+Badulla 25 in. and Hakgala 8 in. below average). That makes weather blame for 1901 *plausible*; it does not
+settle any particular estate, reporting window, weather mechanism or how much of a shortfall weather caused
+(corrected 19 Oct after the second adversarial review). Finer plucking peaked in 1901-02, so 1901 is a year for
+studying joint disclosure of weather and management, not a year in which the weather question is closed.
 
 ## Population
 
