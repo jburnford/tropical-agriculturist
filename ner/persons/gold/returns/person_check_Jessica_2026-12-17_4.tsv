@@ -1,0 +1,501 @@
+dataset	student	gid	pid	row_type	mention_idx	mention_key	one_person	wd_choice	wd_qid	mention_certainty	note	active_minutes	exported_at
+14a933f83ec5	Jessica	G001	P000005	person			y	proposed	Q2916692			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G001	P000005	mention	0	vol027_tropicalagricul271906ceyl#1906-11#002#31				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G001	P000005	mention	1	vol098_iss01_tropical-agriculturist-january-march-1942-98-1#1942-01/03#013#114				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G001	P000005	mention	2	vol035_tropicalagricul351910ceyl#1910-07#069#43				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G001	P000005	mention	3	vol027_tropicalagricul271906ceyl#1906-07/12#001#5				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G002	P000011	person			y	proposed	Q18759275			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G002	P000011	mention	0	vol073_tropical-agriculturist-1929-09-73#1929-09#010#17				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G002	P000011	mention	1	vol082_dli-ernet-229227#1934-02#012#28				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G002	P000011	mention	2	vol057_in-ernet-dli-2015-230764#1921-09#006#171				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G002	P000011	mention	3	vol071_tropical-agriculturist-1928-07-71#1928-07#022#4				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G003	P000013	person			y	proposed	Q128218575		Double-checked Ferguson as the author of the Coconut Planters' Manual mentioned in Mention #1, confirmed it's the same person as you can see here: https://archive.org/details/coconutplantersm00ferg/page/n5/mode/2up. Mention #2 missed an earlier mention of Mr. John Ferguson on that same page, in basically the same paragraph: ""The first of these, the reading by Mr. John Ferguson of a paper on “The Production and Consumption of Tea, Coffee, Cacao, (Cocoa), Cinobona, Coconuts and Oil, and Cinnamon, with reference to TROPICAL AGRICULTURE IN CEYLON," and looking at that paper, I can confirm it's the same person: https://www.scribd.com/document/200805858/CEYLON-IN-1980-s For mention #3, this volume/issue of the magazine is full of references to John Ferguson in his role as editor, so the context around this "Mr. Ferguson" make this mention much more likely. I'm surprised only this chunk got pulled for verification. 	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G003	P000013	mention	0	vol043_lbg-tropicalagricultvol-xliii0000unse-c5y3#1914-10#008#12				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G003	P000013	mention	1	vol012_tropicalagricult1218ceyl#1892-09#099#71				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G003	P000013	mention	2	vol012_tropicalagricult1218ceyl#1892-08#021#118				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G003	P000013	mention	3	vol007_tropicalagricult7188ceyl#1887-12#038#33				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G004	P000018	person			y	none	none		Mention #1 got the OCR text wrong in a way that detracts from important context. In the phrase "Can our amiable "Yet," Mr. Sturgess not enlighten us on the point.", "Yet" is actually "Vet" and as Major George William Sturgess was a notable veterinary surgeon, this makes it much more likely that this refers to the same man.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G004	P000018	mention	0	vol017_tropicalagricult1718ceyl#1898-05#140#6				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G004	P000018	mention	1	vol074_dli-ernet-229223#1930-12#007#76				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G004	P000018	mention	2	vol070_dli-ernet-229220#1928-05#004#181				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G004	P000018	mention	3	vol030_tropicalagricul301908ceyl#1908-06#046#33				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G005	P000043	person			y	unsure	?		None of the listed sources provide enough evidence to be sure this is specifically G. A. Talbot. "Mr. Talbot" throughout, and with the only context from the Wikipedia listing for Gustavus Arthur Talbot being that he became a legislative council member of Ceylon, it's a thin connection. However, I found another page not listed here that is more convincing. https://archive.org/details/tropicalagricult1818ceyl/page/109/ On page 109, a discussion of the Dumont Coffee Company talked about a Mr. G. A. Talbot, which would align more closely with the presented evidence. However, it is difficult to know if this is the same Mr. Talbot cause this discussion is in relation to Brazil, not Ceylon. Page 420 of that same publication gives a much more direct link - it discusses a Mr. G. A. Talbot being the chairman of the Kintyre Tea Estates Company with offices at the Ceylon Association. The 1925 reference, discussing the Kakonde Estate in Uganda, is much more suspect. For one, it would be 5 years after Gustavus Albert Talbot's death in 1920. For two, it is in Uganda, not Ceylon, though the tea-company relationship could carry that. Without more intensive investigation, I am hesitant to draw conclusions there, though it is possible. So I am leaving the verdict at "Can't Tell" for the listed examples, but my overall verdict is that this is the same Mr. Talbot based on examples not represented here.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G005	P000043	mention	0	vol018_tropicalagricult1818ceyl#1899-06#098#5				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G005	P000043	mention	1	vol064_lbg-630-5-tag-v-64#1925-01#004#17				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G005	P000043	mention	2	vol009_tropicalagricult9188ceyl#1889-10#024#34				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G005	P000043	mention	3	vol015_tropicalagricult1518ceyl#1896-06#100#34				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G006	P000052	person			y	proposed	Q8008992		Care should be taken in these records, as there are at least three different "Mr. Ferguson" people listed - a John, an A. M., and the W. or William. For the passage that says "and Mr. Ferguson , inspector of state forests", that reference is weak, but the end of that article, on the next page, ends with a quoted report from "W. Ferguson" However, it lists the report as coming from an office in Melbourne, and I don't know how the Q8008992 Ferguson's position would have interacted with offices in Australia. The balance of probability is that these are all Q8008992, as the found quotes generally relate to botany or forestry.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G006	P000052	mention	0	vol018_tropicalagricult1818ceyl#1899-04#006#202				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G006	P000052	mention	1	vol002_tropicalagricult18821883colo#1883-05#032#5				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G006	P000052	mention	2	vol001_tropicalagricult1188ceyl#1882-02#008#42				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G006	P000052	mention	3	vol003_tropicalagricult18831884colo#1883-12#035#6				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G007	P000054	person			mixed	unsure	?		The first two mentions are definitely Q6144040 as both refer to him as Mr. Taylor of Loolcundra, where Q6144040's estate was located. The mention "fine plucking as defined by Mr. Taylor" has the important context earlier in that same article of it being Jas. Taylor, and that plus it being about tea and being prior to Q6144040's death in 1892 makes me think it's Q6144040 but it's less certain. Only the last mention, the one that says "By DR. J. E. TAYLOR", is Q6231692. 	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G007	P000054	mention	0	vol003_tropicalagricult18831884colo#1883-11#016#21				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G007	P000054	mention	1	vol007_tropicalagricult7188ceyl#1888-03#032#65				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G007	P000054	mention	2	vol006_tropicalagricult18861887colo#1886-07#004#30				2		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G007	P000054	mention	3	vol010_tropicalagricult1018ceyl#1891-06#067#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G008	P000057	person			y	proposed	Q55227768		"Dr. Norris considers that there is a future before lac cultivation and plantations are at the present time being made in Behar. A separate Lac Research Institute is being established at Ranchi" - this mention, despite its lack of specificity in his name, is certainly Q55227768 because he was married to a woman who worked at that institute.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G008	P000057	mention	0	vol066_iss03_tropical-agriculturist-1926-03-66-3#1926-03#002#96				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G008	P000057	mention	1	vol099_iss03_tropical-agriculturist-july-september-1943-99-3#1943-07/09#015#125				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G008	P000057	mention	2	vol084_tropical-agriculturist-1935-02-84#1935-02#011#12				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G008	P000057	mention	3	vol079_iss06_tropical-agriculturist-1932-12-79-6#1932-12#017#127				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G009	P000079	person			y	other	Q21515534		The mention "Calathea Allouya. Hart" is only a 'probably' because of other mentions of Hart in this publication being explicitly J. H. Hart or Hinchley Hart. The mention that says "Dr. Schott, Dr. Parry, Mr. Prestoe, and even Mr. Hart" has a reference earlier in the same page that says "Mr J. H. Hart, F. L. S." that makes this definite.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G009	P000079	mention	0	vol031_tropicalagricul311908ceyl#1908-12#045#167				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G009	P000079	mention	1	vol077_tdl-34003-the-tropical-agriculturist-the-agricultural-journa#1931-10#002#330				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G009	P000079	mention	2	vol012_tropicalagricult1218ceyl#1892-09#106#25				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G009	P000079	mention	3	vol023_tropicalagricult2319ceyl#1903-07#005#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G010	P000107	person			y	proposed	Q1461150		No notes to leave - this one seems pretty straightforward.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G010	P000107	mention	0	vol023_tropicalagricult2319ceyl#1903-11#012#29				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G010	P000107	mention	1	vol063_lbg-630-5-tag-v-63#1924-10#007#35				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G010	P000107	mention	2	vol003_tropicalagricult18831884colo#1883-11#052#8				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G010	P000107	mention	3	vol006_tropicalagricult18861887colo#1886-11#105#28				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G011	P000109	person			y	proposed	Q2607896		Henry Blake being a governor made this one a lot more certain.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G011	P000109	mention	0	vol006_tropicalagricult18861887colo#1887-05#006#2				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G011	P000109	mention	1	vol097_iss03_tropical-agriculturist-1941-09-97-3#1941-09#010#21				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G011	P000109	mention	2	vol014_tropicalagricult1418ceyl#1895-02#003#8				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G011	P000109	mention	3	vol030_tropicalagricul301908ceyl#1908-02#032#8				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G012	P000123	person			y	proposed	Q514794		Mention #1 ("that MR. WICKHAM , who is universally respected") is certain because it's recorded in a separate source - https://catalogue.nla.gov.au/catalog/119264 and this certainty carries to mention #2 ("and of Wickham in respect of the establishment of the plantation rubber industry in the East"). Mention #3 skips over the contextualizing earlier note in the same article, "Mr. H. A, WICKHAM—read a paper on ‘‘The Para Rubber Trees in the East". All of this contributes to certainty for mention #4.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G012	P000123	mention	0	vol042_lbg-630-5-tag-v-42#1914-06#006#2				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G012	P000123	mention	1	vol094_iss04_tropical-agriculturist-1940-04-94-4#1940-04#013#21				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G012	P000123	mention	2	vol037_tropicalagricul371911ceyl#1911-08#048#181				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G012	P000123	mention	3	vol039_tropicalagricul391912ceyl#1912-08#064#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G013	P000152	person			y	other	Q47126427		The primary source I found for ensuring that Q47126427 is the correct Dr. William Small is this: https://www.indexfungorum.org/publications/tbms/09/9(3)152-166.pdf which lists him as an FLS, and the QID notes that same designation. He was a mycologist and botanist, so the mentions of fungi within the appropriate time period are certainly him. He is also noted in the 1915 Uganda Blue Book as a botanist: https://archive.org/stream/blue-book-uganda-1915/BlueBookUganda1915_djvu.txt The mention "1930 · printed as Dr. Small · role: Acting Director of Agriculture" is certain only based on context earlier in the same issue, especially a review of the Second Imperial Mycological Conference. Ditto the "1927 · printed as Dr. W. Small" mention that has his name in a list of other names. Scrolling down a bit to page 201 shows it is the same Dr. Small. So yes, Q47126427 is the person.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G013	P000152	mention	0	vol074_dli-ernet-229223#1930-04#015#35				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G013	P000152	mention	1	vol068_tropical-agriculturist-1927-06-68#1927-06#003#37				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G013	P000152	mention	2	vol071_tropical-agriculturist-1928-10-71#1928-10#005#58				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G013	P000152	mention	3	vol068_tropical-agriculturist-1927-04-68#1927-04#003#28				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G014	P000155	person			?	other	Q75321051		The important link between Q75321051 and the mentions of Thomas and Mr. Farr here is Horton Plains. The QID lists daughter Alice Lorina Farr, as does https://family-tree.cobboldfht.com/biographies/265/thomas-tom-farr which is linked from the Horton Plains Visitor Centre: https://visit-hortonplains.lk/travel-guides-tips/horton-plains-visitor-center/ though if they're all based on the same records, this could just be circular referencing. But the mentions that include Horton Plains feel more likely. The last mention, from 1885, is lacking this context so I'm less confident about that one, and there are too few records to increase my confidence.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G014	P000155	mention	0	vol023_tropicalagricult2319ceyl#1904-03#033#12				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G014	P000155	mention	1	vol019_tropicalagricult1918ceyl#1899-12#033#9				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G014	P000155	mention	2	vol017_tropicalagricult1718ceyl#1898-01#029#18				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G014	P000155	mention	3	vol005_tropicalagricult18851886colo#1885-12#074#10				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G015	P000157	person			y	proposed	Q507802		The 1911 mention is too vague to be sure - it just says Markham. Now it's talking about Amazonian rubber, so it's possible, but it's just too devoid of context to know for sure. The mention that starts "#### Copy of Letter from Mr. Markham" is about cinchona, which is mentioned in the Peruvian context from the earlier record, and Markham was on the cinchona mission to Peru and India.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G015	P000157	mention	0	vol011_tropicalagricult1118ceyl#1892-06#006#12				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G015	P000157	mention	1	vol037_tropicalagricul371911ceyl#1911-08#034#7				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G015	P000157	mention	2	vol001_tropicalagricult1188ceyl#1881-06#076#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G015	P000157	mention	3	vol013_tropicalagricult1318ceyl#1894-03#037#1				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G016	P000181	person			y	none	none		Neither of the suggested QIDs are correct. There is no QID for the correct person: "Sir Charles Henry Collins, CMG (1887–1962), a prominent senior officer in the Ceylon Civil Service (C.C.S.)." His appointment to The Order of Saint Michael and Saint George (CMG) as Deputy Chief Secretary, Ceylon can be found here: https://www.thegazette.co.uk/London/issue/35184/supplement/3284  His service progression should be traceable in the annual Colonial Office lists.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G016	P000181	mention	0	vol086_dli-ernet-229228#1936-01#017#20				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G016	P000181	mention	1	vol087_tropical-agriculturist-1936-12-87#1936-12#012#24				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G016	P000181	mention	2	vol085_tropical-agriculturist-1935-11-85#1935-11#011#4				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G016	P000181	mention	3	vol091_tropical-agriculturist-1938-11-91#1938-11#012#4				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G017	P000182	person			y	proposed	Q21506278		This one was easy - well documented, he has lots of publications, it was all very straightforward.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G017	P000182	mention	0	vol006_tropicalagricult18861887colo#1887-06#005#8				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G017	P000182	mention	1	vol030_tropicalagricul301908ceyl#1908-01#062#16				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G017	P000182	mention	2	vol002_tropicalagricult18821883colo#1882-10#031#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G017	P000182	mention	3	vol017_tropicalagricult1718ceyl#1898-06#005#7				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G018	P000190	person			y	proposed	Q3811143		The only certain mentions are the ones that note his title as "Hon'ble" or M.S.C. The remainder are very likely, given the specificity of his name, but not certain. However, the ones marked 'probable' have context elsewhere in the noted publication that are more certain.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G018	P000190	mention	0	vol082_dli-ernet-229227#1934-08#020#7				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G018	P000190	mention	1	vol088_dli-ernet-229229#1937-04#018#11				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G018	P000190	mention	2	vol085_tropical-agriculturist-1935-09-85#1935-09#011#5				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G018	P000190	mention	3	vol086_dli-ernet-229228#1936-05#011#9				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G019	P000201	person			y	proposed	Q4722515		The "can't tell" mention that just says "Doctor Hall" is too vague to be sure and I could not find any useful context in that same volume. However, I no reason to doubt that it's a different Hall from the listed QID, and the context suggests it could be the same Sir Hall. The rest are much more confident.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G019	P000201	mention	0	vol044_lbg-tropicalagricultvol-xliv0000unse-e6v7#1915-05#020#45				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G019	P000201	mention	1	vol033_tropicalagricul331909ceyl#1909-07#025#21				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G019	P000201	mention	2	vol067_iss05_tropical-agriculturist-1926-11-67-5#1926-11#005#59				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G019	P000201	mention	3	vol074_dli-ernet-229223#1930-07#008#6				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G020	P000203	person			?	none	none		None of the QIDs align with what we know about D. S. Cameron. I have found additional details about him in other sources: https://www.historyofceylontea.com/tea-planters/planters-registry/cameron-d-s--11115986.html and multiple mentions in the Ferguson's Ceylon Directories, including page 948 of the 1925 issue. Another issue with these mentions is the only ones that can be sure of being the same person are those that list a middle initial. Searching through the History of Tea documents shows there are a LOT of Camerons in Ceylon at this time, so "Mr. Cameron" is not specific enough. However, they are in issues that have important context earlier - they're usually minutes entries that list a D.S. Cameron in the roll call at the beginning. The one I am truly unsure about is the first one - "such names as de Saussure, Liebig, Hellriegel, Lawes, Gilbert, Cameron , Whitney, Hall and Russell" - this is a list of influential soil scientists, and nothing I can find about D.S. Cameron suggests he held such field-specific esteem. So that first mention feels disconnected from the others, though it is difficult to be sure.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G020	P000203	mention	0	vol064_lbg-630-5-tag-v-64#1925-04#006#8				2		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G020	P000203	mention	1	vol060_lbg-tropicalagricultvol-lx-1923-0000unse-n0c4#1923-06#017#97				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G020	P000203	mention	2	vol068_tropical-agriculturist-1927-06-68#1927-06#012#24				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G020	P000203	mention	3	vol066_iss02_tropical-agriculturist-1926-02-66-2#1926-02#012#16				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G021	P000204	person			mixed	unsure	?		This list of mentions is multiple people. There is Sir John Anderson, Q6218961, mentioned as "HIS EXCELLENCY SIR JOHN ANDERSON, G.C.M.G., K.C.B., GOVERNOR". Then there is a separate J. Anderson, a prominent Scottish coffee and tea planter, who acted as a representative for Kandy and Matale West districts for the Planters' Association of Ceylon. I do not believe the latter Anderson has a QID. He is mentioned here: https://archive.org/stream/proceedingsroya16unkngoog/proceedingsroya16unkngoog_djvu.txt as "Anderson, James, J.P., Bandarapola, Matale, Ceylon" as he seems to have owned Bandarapola Estate. I believe that it is more likely that the majority of mentions point to him, not Sir Anderson. However, I think there may be yet a third J. Anderson, referenced in this mention: "however, both formerly Ceylon men, viz., J. Anderson , once of the Oriental Bank, and J. K. Morrison, a former inspector of the same institution". This might be a John Anderson who was a former senior overseas officer/manager for the Oriental Bank in Ceylon. I tried to find mentions of him in Ferguson's Directory but the name is too generic. Overall, I can't confidently separate out any of these mentions besides Sir Anderson.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G021	P000204	mention	0	vol048_iss06_tropical-agriculturist-1917-06-48-6#1917-06#035#311				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G021	P000204	mention	1	vol012_tropicalagricult1218ceyl#1892-11#084#5				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G021	P000204	mention	2	vol013_tropicalagricult1318ceyl#1893-12#101#4				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G021	P000204	mention	3	vol012_tropicalagricult1218ceyl#1892-07#063#4				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G022	P000209	person			mixed	proposed	Q3568610		The mention that says "(just as Mr. Fawcett was named "M. P. for India")" is likely referring to the nickname for British economist and Liberal MP Henry Fawcett. The others refer to the botanist William Fawcett of Q3568610.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G022	P000209	mention	0	vol008_tropicalagricult8188ceyl#1889-01#095#1				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G022	P000209	mention	1	vol001_tropicalagricult1188ceyl#1882-03#137#33				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G022	P000209	mention	2	vol008_tropicalagricult8188ceyl#1889-05#112#83				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G022	P000209	mention	3	vol018_tropicalagricult1818ceyl#1899-03#006#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G023	P000210	person			?	proposed	Q6694		For three out of four mentions, they are too generic to be sure. References to "Humboldt" or "Humbolt" don't have enough context with them to know if it's Q6694. Only the 1888 mention that has 'Alexander von Humboldt' is specific enough, and that is for sure Q6694.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G023	P000210	mention	0	vol004_tropicalagricult18841885colo#1885-02#046#33				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G023	P000210	mention	1	vol008_tropicalagricult8188ceyl#1888-12#063#58				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G023	P000210	mention	2	vol008_tropicalagricult8188ceyl#1888-12#063#14				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G023	P000210	mention	3	vol012_tropicalagricult1218ceyl#1892-11#073#6				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G024	P000220	person			mixed	proposed	Q4078432		The Mr. Barnes mention seems to be John Greenwood Barnes due to his co-mention of Mr. Armitage, who seems to be Jeremiah Downs Armitage: https://trove.nla.gov.au/newspaper/article/20224919 http://www.mackayhistory.org/research/placenames/placenames.html The others, mentioned as General Barnes, Governor Barnes, and Sir Edward Barnes, are all Q4078432.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G024	P000220	mention	0	vol004_tropicalagricult18841885colo#1884-11#030#26				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G024	P000220	mention	1	vol058_dli-ernet-229219#1922-02#003#19				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G024	P000220	mention	2	vol006_tropicalagricult18861887colo#1886-12#075#12				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G024	P000220	mention	3	vol013_tropicalagricult1318ceyl#1893-08#002#59				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G025	P000298	person			y	proposed	Q123150881		The "Mr. Taylor" mention discusses rubber, so I'm fairly sure it's R. A. Taylor based on this: https://www.rrisl.gov.lk/content/files/Journals/Journal%20Vol_1%20-%20RRSQC-QC01-1924.pdf The one that says "Taylor (7)" is still likely R. A. Taylor but is much more difficult to corroborate. The other two specifically list R. A. Taylor so are certain.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G025	P000298	mention	0	vol075_tropical-agriculturist-1930-08-75#1930-08#012#63				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G025	P000298	mention	1	vol072_dli-ernet-229221#1929-08#006#51				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G025	P000298	mention	2	vol072_dli-ernet-229221#1929-08#006#81				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G025	P000298	mention	3	vol068_tropical-agriculturist-1927-04-68#1927-04#003#52				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G026	P000314	person			y	proposed	Q1700717		These mentions are all likely to be Q1700717. "Sir John Kirk" is specific enough to be certain, and the rest are all associated with East Africa, which is where Q1700717 did much of his botany. However, this at the top of this person check tool: "Printed as Sir John Kirk · Dr. Kirk · Kirk · Dr. John Kirk · SIR JOHN KIRK · Commissioner Van Kirk" is confusing - where does 'Commissioner Van Kirk' come from? That one is obviously wrong, definitely a different person. But it does not come up in these mentions, so I'm not sure why that was included.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G026	P000314	mention	0	vol014_tropicalagricult1418ceyl#1895-06#159#88				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G026	P000314	mention	1	vol004_tropicalagricult18841885colo#1884-08#008#6				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G026	P000314	mention	2	vol011_tropicalagricult1118ceyl#1892-01#071#17				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G026	P000314	mention	3	vol001_tropicalagricult1188ceyl#1881-09#100#29				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G027	P000382	person			y	proposed	Q22243469		Throughout, very likely that this is the same Dr. Dyer, confirmed in the ones where other pages list his full name.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G027	P000382	mention	0	vol026_tropicalagricul261906ceyl#1906-04#020#3				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G027	P000382	mention	1	vol022_tropicalagricult2219ceyl#1902-08#120#9				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G027	P000382	mention	2	vol021_tropicalagricult2119ceyl#1901-09#002#29				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G027	P000382	mention	3	vol023_tropicalagricult2319ceyl#1904-04#142#14				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G028	P000421	person			y	proposed	Q8344896		All of the references likely refer to Q8344896, because of his work in sugar botany and because he is the author of "The Report on the failure of the cacao crop in Dominica\* (1892-3)". The certainly in the last mention is because they give additional initials that for sure tie to the listed QID. 	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G028	P000421	mention	0	vol094_iss04_tropical-agriculturist-1940-04-94-4#1940-04#013#25				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G028	P000421	mention	1	vol045_lbg-630-5-tag-v-45#1915-11#040#2				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G028	P000421	mention	2	vol013_tropicalagricult1318ceyl#1893-11#127#3				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G028	P000421	mention	3	vol018_tropicalagricult1818ceyl#1899-04#002#116				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G029	P000422	person			y	none	none		While it is likely that all the mentions are the same person, they are not for the listed QID. There is no Wikidata entry for who I think is the correct person: Frederick Hardy (1889-1977), a professor of soil science who joined the West Indian Agricultural College in 1922. More about him here: https://www.sciencedirect.com/science/article/pii/S0341816226002183	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G029	P000422	mention	0	vol074_dli-ernet-229223#1930-01#016#2				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G029	P000422	mention	1	vol085_tropical-agriculturist-1935-07-85#1935-07#005#17				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G029	P000422	mention	2	vol070_dli-ernet-229220#1928-03#018#0				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G029	P000422	mention	3	vol086_dli-ernet-229228#1936-02#007#13				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G030	P000438	person			y	proposed	Q61439			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G030	P000438	mention	0	vol013_tropicalagricult1318ceyl#1894-05#128#36				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G030	P000438	mention	1	vol042_lbg-630-5-tag-v-42#1914-05#067#9				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G030	P000438	mention	2	vol007_tropicalagricult7188ceyl#1888-03#086#11				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G030	P000438	mention	3	vol012_tropicalagricult1218ceyl#1893-03#097#33				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G031	P000440	person			y	proposed	Q2065240		The full-name mentions are a no-brainer. The mention that only refers to him as the Director of the Royal Botanic Gardens, Kew is still him. It's from 1892, and he was the director between 1885-1905: https://en.wikipedia.org/wiki/Directors_of_the_Royal_Botanic_Gardens,_Kew So yes, all are Q2065240.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G031	P000440	mention	0	vol017_tropicalagricult1718ceyl#1898-05#004#7				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G031	P000440	mention	1	vol033_tropicalagricul331909ceyl#1909-12#026#64				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G031	P000440	mention	2	vol001_tropicalagricult1188ceyl#1881-10#150#21				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G031	P000440	mention	3	vol018_tropicalagricult1818ceyl#1899-03#175#14				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G032	P000452	person			y	none	none		While there is no Wikidata entry for the likely candidate, I think these mentions refer to https://www.nationaalherbarium.nl/FMCollectors/D/DerryR.htm Robert Derry. I can't find direct links to the reports mentioned, which is too bad cause they'd likely confirm the author, but I think this is the most likely lead.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G032	P000452	mention	0	vol019_tropicalagricult1918ceyl#1900-02#033#19				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G032	P000452	mention	1	vol017_tropicalagricult1718ceyl#1898-06#050#19				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G032	P000452	mention	2	vol028_tropicalagricul281907ceyl#1907-06#002#5				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G032	P000452	mention	3	vol035_tropicalagricul351910ceyl#1910-07#069#34				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G033	P000510	person			y	proposed	Q94277735		All of these are specific enough to be certain. He is also the confirmed author of "Manual of the Wanni Districts."	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G033	P000510	mention	0	vol041_lbg-vol-xli-tropicalagricult0000dewi-t3r5#1913-12#052#66				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G033	P000510	mention	1	vol032_tropicalagricul321909ceyl#1909-05#037#41				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G033	P000510	mention	2	vol027_tropicalagricul271906ceyl#1906-12#032#21				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G033	P000510	mention	3	vol027_tropicalagricul271906ceyl#1906-12#024#8				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G034	P000526	person			y	proposed	Q27733785		The 'probably' is because I think it's referring to "A Text-Book of Tropical Agriculture" which was authored by H.A. Alford Nicholls, but its shorthand title makes that only a probably. Everything else is very specific.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G034	P000526	mention	0	vol015_tropicalagricult1518ceyl#1896-01#063#23				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G034	P000526	mention	1	vol035_tropicalagricul351910ceyl#1910-09#030#62				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G034	P000526	mention	2	vol007_tropicalagricult7188ceyl#1888-06#104#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G034	P000526	mention	3	vol013_tropicalagricult1318ceyl#1893-08#062#20				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G035	P000538	person			mixed	unsure	?		The "Hutchinson and Richards" mention is not D. T. Richards. It seems like it refers to Eric H. Richards, who worked with H. B. Hutchinson at Rothamsted Experimental Station, publishing their straw-to-manure/ADCO process findings in 1921. He is referenced here: https://www.journeytoforever.org/farm_library/HowardWPA/WPA3.html and https://pmc.ncbi.nlm.nih.gov/articles/PMC7617516/ The D.T. Richards entries are specific enough to be certain, and the snippet that says "Mr. Richards said in regard to packing materials" comes from meeting minutes that earlier list his full name as "Ceylon Estates Proprietary Association (Mr. D. T. Richards)". The D.T. Richards mentions are likely Q75822513 but it's such a bare-bones listing that I don't feel certain in confirming that link.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G035	P000538	mention	0	vol080_dli-ernet-229226#1933-01#016#3				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G035	P000538	mention	1	vol090_iss06_tropical-agriculturist-1938-06-90-6#1938-06#017#39				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G035	P000538	mention	2	vol086_dli-ernet-229228#1936-01#017#12				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G035	P000538	mention	3	vol089_tropical-agriculturist-1937-08-89#1937-08#010#19				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G036	P000556	person			y	none	none		This one is tough - no QID candidate, and little context in the issues even outside of the minutes lists showed in the mentions. The only possible candidate I've been able to surface is George Allen Coombe (1880-1956), who went by Allen. https://www.andrewwarland.com.au/SriLanka/srilanka.html The reason I think it's possible is because R. G. Coombe also comes up in these issues alongside A. Coombe, which could be George Allen's brother, Robert Gorton Coombe, who was also in Sri Lanka. But I am not at all certain about any of this.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G036	P000556	mention	0	vol072_dli-ernet-229221#1929-01/06#031#29				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G036	P000556	mention	1	vol067_iss04_tropical-agriculturist-1926-10-67-4#1926-10#012#6				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G036	P000556	mention	2	vol069_tropical-agriculturist-1927-10-69#1927-10#019#13				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G036	P000556	mention	3	vol068_tropical-agriculturist-1927-06-68#1927-06#012#13				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G037	P000573	person			?	unsure	?		I cannot find any candidates or information to suggest who this person, or possible people, are. Jayatilleke was an extremely common Sinhalese surname among the Mudaliyar/headman class in this era, and there were multiple unrelated prominent Jayatilleke Mudaliyars. It is possible they were too minor a functionary to have been catalogued in English genealogies, or in searchable databases.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G037	P000573	mention	0	vol059_tropicalagricult0059unse#1922-08#018#4				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G037	P000573	mention	1	vol043_lbg-tropicalagricultvol-xliii0000unse-c5y3#1914-08#055#56				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G037	P000573	mention	2	vol043_lbg-tropicalagricultvol-xliii0000unse-c5y3#1914-10#019#32				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G037	P000573	mention	3	vol051_iss01_tropical-agriculturist-1918-07-51-1#1918-07#002#141				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G038	P000576	person			mixed	unsure	?		There are two separate people in this list. The mentions from 1889, 1885, and 1903 are definitely Q75711752. Earlier mentions in the same issue as ". It brings the accounts up to the date of this meeting with the exception of these subscriptions for 1903 viz. R15 and Mr Shand 's cheque for R45 from the Nawalapitiya branch." detail P.R. Shand. But the 1943 mention could be his nephew, C. B. Loudoun-Shand, for two reasons. #1 1943 is after the 1932 death of P.R. Shand. #2 It mentions people visiting Delta to see pig-keeping and land-development work, and there is documentation of the Loundoun-Shand family living in the area at the time. The nephew Shand can be found here https://en.wikipedia.org/wiki/Eric_Loudoun-Shand and here http://www.worldgenweb.org/lkawgw/obit1932.htm	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G038	P000576	mention	0	vol099_iss04_tropical-agriculturist-october-december-1943-99-4#1943-10/12#013#31				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G038	P000576	mention	1	vol022_tropicalagricult2219ceyl#1903-04#017#59				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G038	P000576	mention	2	vol004_tropicalagricult18841885colo#1885-04#129#20				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G038	P000576	mention	3	vol008_tropicalagricult8188ceyl#1889-02#167#26				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G039	P000612	person			y	none	none		Neither of the listed QIDs are correct. I have a suspicion that the correct candidate is W. J. Gallagher, M.A., Government Mycologist, Federated Malay States Department of Agriculture. I have a few indirect sources for him: https://eresources.nlb.gov.sg/newspapers/digitised/article/straitsechomail19100519-1.2.13 he comes up in a reference in https://onlinelibrary.wiley.com/doi/10.1111/j.1744-7348.1915.tb05426.x and he is briefly mentioned in https://dn710601.ca.archive.org/0/items/biostor-146681/biostor-146681.pdf The only mention I don't know how to classify, the one that says "While it is hardly fair to expect planters and experts to maintain the same views for all time, we certainly feel justified in giving publicity to the opinions expressed by such men as Malcolm Cumming, Francis Pears, and Gallagher ." because no where else in this issue does it contextualize who this particular Gallagher is. But it could still be my W.J. Gallagher, so I don't know.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G039	P000612	mention	0	vol034_tropicalagricul341910ceyl#1910-03#054#5				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G039	P000612	mention	1	vol034_tropicalagricul341910ceyl#1910-06#039#35				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G039	P000612	mention	2	vol035_tropicalagricul351910ceyl#1910-08#046#0				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G039	P000612	mention	3	vol039_tropicalagricul391912ceyl#1912-10#058#10				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G040	P000650	person			mixed	none	none		The bottom of page 86 here solves the problem:  https://archive.org/details/tropical-agriculturist_1918-08_51_2/page/86 This is Henry L. Van Buuren. Unfortunately, I cannot find any biographical info for Henry L. Van Buuren. Also, the 1888 mention, "where that hardy son of the soil Hugh B. so long and so faithfully served" seems to be an unrelated person to the point where I'm not sure why it's included. There's no "Van" and no L. That is likely a different person entirely, but I also cannot find a candidate for that person. This is a tough entry.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G040	P000650	mention	0	vol051_iss02_tropical-agriculturist-1918-08-51-2#1918-08#018#13				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G040	P000650	mention	1	vol052_iss01_tropical-agriculturist-1919-01-52-1#1919-01#013#24				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G040	P000650	mention	2	vol049_iss04_tropical-agriculturist-1917-10-49-4#1917-10#022#17				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G040	P000650	mention	3	vol008_tropicalagricult8188ceyl#1888-12#103#52				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G041	P000679	person			y	proposed	Q1236294		The 'probably' mentions are because there is less info given for the person's name, but I'm pretty sure they're the same because they are all in direct reference to entomology.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G041	P000679	mention	0	vol015_tropicalagricult1518ceyl#1895-09#002#37				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G041	P000679	mention	1	vol015_tropicalagricult1518ceyl#1896-04#115#3				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G041	P000679	mention	2	vol004_tropicalagricult18841885colo#1884-12#023#18				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G041	P000679	mention	3	vol009_tropicalagricult9188ceyl#1889-10#149#5				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G042	P000680	person			y	proposed	Q66361254		All of these seem to align with Q66361254's career trajectory and date range. Especially since other mentions within some of these issues refer to Mr. J. Capper of the Ceylon Times.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G042	P000680	mention	0	vol008_tropicalagricult8188ceyl#1888-10#086#9				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G042	P000680	mention	1	vol005_tropicalagricult18851886colo#1885-09#136#239				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G042	P000680	mention	2	vol018_tropicalagricult1818ceyl#1899-06#001#73				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G042	P000680	mention	3	vol013_tropicalagricult1318ceyl#1894-06#001#33				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G043	P000687	person			y	proposed	Q61988298			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G043	P000687	mention	0	vol027_tropicalagricul271906ceyl#1906-07#025#6				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G043	P000687	mention	1	vol019_tropicalagricult1918ceyl#1899-10#045#44				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G043	P000687	mention	2	vol027_tropicalagricul271906ceyl#1906-12#004#134				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G043	P000687	mention	3	vol027_tropicalagricul271906ceyl#1906-10#004#45				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G044	P000690	person			y	proposed	Q5006745			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G044	P000690	mention	0	vol032_tropicalagricul321909ceyl#1909-01#099#11				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G044	P000690	mention	1	vol019_tropicalagricult1918ceyl#1899-11#001#56				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G044	P000690	mention	2	vol055_lbg-630-5-tag-v-55#1920-08#014#17				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G044	P000690	mention	3	vol019_tropicalagricult1918ceyl#1899-10#007#51				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G045	P000727	person			?	unsure	?		This one is very sparse. My only lead is this link: https://en.wikipedia.org/wiki/Madras_Legislative_Council_(1891%E2%80%931909) Confirms a "G. Romilly" as a member of the Madras Legislative Council, 1895–96 and 1897–98, matches the journal's "The Hon'ble Mr. G. Romilly" title and sits within the 1886–1903 mention range. No further biographical detail given; not independently linked to the Peerage's George Romilly (1852–1933) or to any Wynaad/planting record.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G045	P000727	mention	0	vol015_tropicalagricult1518ceyl#1896-03#062#32				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G045	P000727	mention	1	vol022_tropicalagricult2219ceyl#1903-02#102#6				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G045	P000727	mention	2	vol015_tropicalagricult1518ceyl#1895-10#040#15				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G045	P000727	mention	3	vol014_tropicalagricult1418ceyl#1895-02#125#23				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G046	P000759	person			y	none	none		I might have found him. https://www.thegazette.co.uk/London/issue/27018/page/6320 Edward H. Hancock: City of London produce broker, Hancock Brothers & Co., 28 Mincing Lane. Served as director across several London-registered Ceylon estate companies in the 1890s–1900s, repeatedly alongside the same two colleagues, Charles A. Reiss and Adolf Zimmern. His professional base (Mincing Lane) and one specific Ceylon company's office address (Lime Street) both match the mentions. I couldn't find any other biographical information about him.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G046	P000759	mention	0	vol019_tropicalagricult1918ceyl#1900-01#058#9				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G046	P000759	mention	1	vol015_tropicalagricult1518ceyl#1896-05#068#1				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G046	P000759	mention	2	vol021_tropicalagricult2119ceyl#1902-06#036#3				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G046	P000759	mention	3	vol018_tropicalagricult1818ceyl#1898-09#092#66				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G047	P000766	person			mixed	proposed	Q5930356		Three of these mentions are the grandson, and one is the grandfather. The 1912 mention, "The people's little property was at the mercy of the "Modliars" (note by Cleghorn , Secretary of the Records of the island, 1799, on Dutch Administration.)" is Q14610754 because this was before the grandson was born. The other listed mentions are the grandson Q5930356.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G047	P000766	mention	0	vol038_tropicalagricul381912ceyl#1912-01#009#34				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G047	P000766	mention	1	vol004_tropicalagricult18841885colo#1884-12#073#23				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G047	P000766	mention	2	vol006_tropicalagricult18861887colo#1887-03#034#23				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G047	P000766	mention	3	vol004_tropicalagricult18841885colo#1884-10#023#46				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G048	P000785	person			mixed	unsure	?		There are two people here. The 1926 mention is John Andrew Crichton, an agricultural scientist at the Rowett Research Institute in Aberdeen. More here: https://rse.org.uk/wp-content/uploads/2021/07/RSE-Fellows-BiographicalIndex-1.pdf For the other Crichton, I have more of a business-relationship idea of his identity than actual biographical info. He is sole Managing Director of the Anglo-Ceylon and General Estates Co. from Feb 1894, under Chairman Quintin Hogg, succeeding joint-MD arrangement with W. Cotton Rohde, but that is all I have. I cannot disambiguate him to a specific QID, though it's more likely he's Q75878821 since that one mentions 'barrister', but ultimately both QIDs are too thin and scant to be sure. I found no other biographical info.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G048	P000785	mention	0	vol013_tropicalagricult1318ceyl#1893-11#104#13				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G048	P000785	mention	1	vol067_iss01_tropical-agriculturist-1926-07-67-1#1926-07#011#24				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G048	P000785	mention	2	vol014_tropicalagricult1418ceyl#1894-09#073#12				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G048	P000785	mention	3	vol019_tropicalagricult1918ceyl#1899-09#090#2				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G049	P000795	person			y	proposed	Q507802		All the mentions besides 1886 are specific enough to be sure. The 1886 one is talking about cinchona, so also sure it's Sir Markham.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G049	P000795	mention	0	vol077_tdl-34003-the-tropical-agriculturist-the-agricultural-journa#1931-11#002#85				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G049	P000795	mention	1	vol016_tropicalagricult1618ceyl#1896-07#088#123				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G049	P000795	mention	2	vol011_tropicalagricult1118ceyl#1892-05#067#5				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G049	P000795	mention	3	vol005_tropicalagricult18851886colo#1886-06#135#13				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G050	P000811	person			y	proposed	Q16031724		The 1882 mention is a bit general, but a few lines earlier, it says "Mr. Jas Inglis", so I'm sure it's the same person.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G050	P000811	mention	0	vol013_tropicalagricult1318ceyl#1894-02#031#8				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G050	P000811	mention	1	vol002_tropicalagricult18821883colo#1882-07#106#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G050	P000811	mention	2	vol004_tropicalagricult18841885colo#1885-03#037#21				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G050	P000811	mention	3	vol030_tropicalagricul301908ceyl#1908-03#055#15				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G051	P000837	person			mixed	proposed	Q19056540		The 1902 mention seems like a different person, as the QID would have E. J. Livera being roughly 5 years old in 1902. It could be a relative, or someone else entirely. The others seem to align with the QID and https://www.historyofceylontea.com/ceylon-publications/fergusons-directory/1944-fergusons-ceylon-directory/pdf/resources/1944-fergusons-ceylon-directory.pdf	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G051	P000837	mention	0	vol021_tropicalagricult2119ceyl#1902-04#018#10				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G051	P000837	mention	1	vol088_dli-ernet-229229#1937-03#008#37				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G051	P000837	mention	2	vol088_dli-ernet-229229#1937-03#008#54				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G051	P000837	mention	3	vol058_dli-ernet-229219#1922-03#002#1016				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G052	P000865	person			y	none	none		I think I found bio info for this person. A. A. Bowie, Ceylon tea planter, active 1880–1929. Early career at Mattakelle (1880) and Holyrood East (1883–99); long tenure as Assistant Manager then Manager of Great Western estate, Talawakelle, Dimbula district (1898–1929). Fits the journal's "Hon. Secy., Dimbula P.A." and Great Western poultry-pioneer roles by estate/district. https://www.historyofceylontea.com/tea-planters/planters-registry/bowie-a-a--11117557.html https://www.historyofceylontea.com/tea-estates/estates-registry/great-western--5654.html 	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G052	P000865	mention	0	vol062_lbg-630-5-tag-v-62#1924-04#008#19				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G052	P000865	mention	1	vol070_dli-ernet-229220#1928-06#003#46				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G052	P000865	mention	2	vol012_tropicalagricult1218ceyl#1893-05#031#10				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G052	P000865	mention	3	vol041_lbg-vol-xli-tropicalagricult0000dewi-t3r5#1913-11#044#5				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G053	P000874	person			y	proposed	Q18042777			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G053	P000874	mention	0	vol003_tropicalagricult18831884colo#1884-06#015#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G053	P000874	mention	1	vol033_tropicalagricul331909ceyl#1909-10#007#33				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G053	P000874	mention	2	vol013_tropicalagricult1318ceyl#1893-11#054#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G053	P000874	mention	3	vol010_tropicalagricult1018ceyl#1891-04#065#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G054	P000883	person			y	unsure	?		I am not confident the QID is related to the person in the mentions. I think the mentions are about the Edward Pettit mentioned here: https://www.thegazette.co.uk/London/issue/25604/page/3225 I am not sure that this mention is the same person, due to its thinness, but it seems possible: "I quite endorse all that was said by Mr Pettit on the subject." The other mentions note him being an Esq. or are related to the Lanka Plantations Company, who is headquartered at the addresses associated with the business in the Gazette pdf.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G054	P000883	mention	0	vol022_tropicalagricult2219ceyl#1903-01#034#8				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G054	P000883	mention	1	vol015_tropicalagricult1518ceyl#1896-01#019#32				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G054	P000883	mention	2	vol014_tropicalagricult1418ceyl#1894-12#038#2				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G054	P000883	mention	3	vol010_tropicalagricult1018ceyl#1891-01#086#3				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G055	P000895	person			mixed	unsure	?		I think there are two people here. Sir William seems to be Sir William Jackson Hooker, father of Sir Joseph Dalton Hooker, mentioned alongside him. https://en.wikipedia.org/wiki/William_Jackson_Hooker But the rest, I cannot find an identity for, or any information to help. It seems possible that he was a successful local, but I was unable to trace it to a record or ensure it's a single person (though that seems likely).	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G055	P000895	mention	0	vol018_tropicalagricult1818ceyl#1898-08#099#0				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G055	P000895	mention	1	vol001_tropicalagricult1188ceyl#1882-01#031#1				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G055	P000895	mention	2	vol018_tropicalagricult1818ceyl#1898-12#034#4				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G055	P000895	mention	3	vol023_tropicalagricult2319ceyl#1903-08#146#137				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G056	P000896	person			y	none	none		I believe these reference this James Robert Mosse https://www.gracesguide.co.uk/James_Robert_Mosse and all of the details in the mentions align with his biography.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G056	P000896	mention	0	vol004_tropicalagricult18841885colo#1885-05#054#11				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G056	P000896	mention	1	vol004_tropicalagricult18841885colo#1884-07#046#254				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G056	P000896	mention	2	vol012_tropicalagricult1218ceyl#1893-02#025#92				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G056	P000896	mention	3	vol007_tropicalagricult7188ceyl#1888-03#031#49				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G057	P000927	person			y	proposed	Q5129066			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G057	P000927	mention	0	vol094_iss06_tropical-agriculturist-1940-06-94-6#1940-06#004#85				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G057	P000927	mention	1	vol090_iss01_tropical-agriculturist-1938-01-90-1#1938-01#015#86				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G057	P000927	mention	2	vol086_dli-ernet-229228#1936-02#002#76				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G057	P000927	mention	3	vol088_dli-ernet-229229#1937-07#015#19				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G058	P000970	person			y	none	none		The only thing I can find about T. J. Lawrance is that he was a a colleague/owner of Balmoral Estates Co., Ltd., a London holding company for the Balmoral tea estate in Ceylon, alongside E. Bowden Smith. https://www.historyofceylontea.com/tea-planters/planters-registry/ld-balmoral-estates-co--11119647.html https://www.historyofceylontea.com/tea-planters/planters-registry/smith-e-bowden--11118418.html I can find no biographical information nor associated QID. It feels likely that all the mentions are the same person, but I don't know which person.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G058	P000970	mention	0	vol018_tropicalagricult1818ceyl#1899-06#058#15				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G058	P000970	mention	1	vol016_tropicalagricult1618ceyl#1896-09#090#4				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G058	P000970	mention	2	vol012_tropicalagricult1218ceyl#1893-02#075#4				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G058	P000970	mention	3	vol020_tropicalagricult2019ceyl#1901-02#076#3				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G059	P000980	person			y	none	none		Based on the time and minutes contexts, I believe this is all the same person. But I cannot find any details about this person.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G059	P000980	mention	0	vol092_tropical-agriculturist-1939-06-92#1939-06#013#113				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G059	P000980	mention	1	vol088_dli-ernet-229229#1937-05#009#11				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G059	P000980	mention	2	vol091_tropical-agriculturist-1938-09-91#1938-09#012#9				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G059	P000980	mention	3	vol085_tropical-agriculturist-1935-11-85#1935-11#010#11				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G060	P001016	person			y	other	Q6232051		The listed QID seems to be a family member of who I think is the correct person: https://www.wikidata.org/wiki/Q6232051 All of the mentions seem to point to the new QID, as they are all about him being a Melbourne tea merchant and parts of tea juries, but not specific enough to be 100% certain.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G060	P001016	mention	0	vol002_tropicalagricult18821883colo#1883-03#109#9				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G060	P001016	mention	1	vol001_tropicalagricult1188ceyl#1881-06#008#4				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G060	P001016	mention	2	vol001_tropicalagricult1188ceyl#1882-06#019#2				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G060	P001016	mention	3	vol001_tropicalagricult1188ceyl#1881-06#006#9				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G061	P001024	person			y	other	Q3161065		I am confused about how this one had no candidate. Sir James Emerson Tennent is a noted colonial administrator in Ceylon, as well as a naturalist. https://www.wikidata.org/wiki/Q3161065 	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G061	P001024	mention	0	vol008_tropicalagricult8188ceyl#1888-12#106#6				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G061	P001024	mention	1	vol008_tropicalagricult8188ceyl#1888-12#106#53				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G061	P001024	mention	2	vol031_tropicalagricul311908ceyl#1908-10#028#12				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G061	P001024	mention	3	vol001_tropicalagricult1188ceyl#1881-06#109#19				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G062	P001034	person			y	other	Q4881236		This seems to be Beilby Lawley, 3rd Baron Wenlock, https://www.wikidata.org/wiki/Q4881236 However, only Wikipedia, not Wikidata, lists his Madras governorship.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G062	P001034	mention	0	vol012_tropicalagricult1218ceyl#1893-01#035#3				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G062	P001034	mention	1	vol011_tropicalagricult1118ceyl#1891-07#102#15				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G062	P001034	mention	2	vol015_tropicalagricult1518ceyl#1896-03#079#1				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G062	P001034	mention	3	vol012_tropicalagricult1218ceyl#1892-08#026#8				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G063	P001039	person			mixed	none	none		The listed QID can't be the right person, as these mentions are all outside of his lifespan. The 1922 person seems to be C. W. Carpenter, Hawaii Agricultural Experiment Station, T. H. (Territory of Hawaii), based on the citation attached to the mention. I can't confirm, but he might be https://www.wikidata.org/wiki/Q21393520 The other three mentions of the CSO at Tocklai are a different person. However, I can find very few pointers to who he is. He's mentioned here https://www.india.vardill.org/griffiths/tea and here https://archive.org/stream/in.ernet.dli.2015.39957/2015.39957.Indian-Tea-Association-Annual-Report-1925_djvu.txt but I can't attach his identity to anything else at this level of review.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G063	P001039	mention	0	vol074_dli-ernet-229223#1930-04#017#126				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G063	P001039	mention	1	vol058_dli-ernet-229219#1922-04#020#45				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G063	P001039	mention	2	vol066_iss02_tropical-agriculturist-1926-02-66-2#1926-02#002#119				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G063	P001039	mention	3	vol090_iss06_tropical-agriculturist-1938-06-90-6#1938-06#017#46				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G064	P001066	person			y	proposed	Q52149604		In the "printed as" line, it mentions Major-General Beadle. That's not in the snippets provided and is almost certainly someone else. But in the mentions, all point firmly to Q52149604.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G064	P001066	mention	0	vol034_tropicalagricul341910ceyl#1910-03#055#7				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G064	P001066	mention	1	vol045_lbg-630-5-tag-v-45#1915-10#036#74				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G064	P001066	mention	2	vol045_lbg-630-5-tag-v-45#1915-10#036#45				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G064	P001066	mention	3	vol035_tropicalagricul351910ceyl#1910-08#007#19				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G065	P001068	person			y	none	none		I went into a pretty deep dive on this one. I think D. Sandmann is David Sandmann of Berlin, proprietor of D. Sandmann (Kognak-Brennerei und Schaumweinfabrik, Alexandrinenstr. 105/106). Berliner Adreßbuch 1909–10: member of the Berlin Handelskammer (1910: 1st chairman of its spirits/fruit juice/vinegar section); "Bürgerdeputierter" on Berlin's municipal Fachschulen deputation (same address); a "Sandmann, Fabrikant" is listed as Handelsrichter, Landgericht I (first name not given). Seems to have been sent by the German Colonial Office to study rubber in Asia (1906) and Brazil (1907). Info found from this database, with two main pages: https://digital.zlb.de/viewer/image/34115495_1909/3410/ and https://digital.zlb.de/viewer/image/34115495_1910/3464/ But no Wikidata/pedia entry or biographical information to link. I am pretty sure all the mentions are the same person, though.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G065	P001068	mention	0	vol035_tropicalagricul351910ceyl#1910-10#025#50				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G065	P001068	mention	1	vol032_tropicalagricul321909ceyl#1909-04#106#0				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G065	P001068	mention	2	vol031_tropicalagricul311908ceyl#1908-10#031#3				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G065	P001068	mention	3	vol033_tropicalagricul331909ceyl#1909-10#063#3				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G066	P001069	person			y	none	none		The listed QID links to two 2016 papers, so definitely not our Crole. I found the book referenced, https://openlibrary.org/authors/OL5395254A but can't find any Wikidata entries or other biographical info for the author. The mentions are definitely all about the author though, since they're all about his book.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G066	P001069	mention	0	vol017_tropicalagricult1718ceyl#1897-08#042#25				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G066	P001069	mention	1	vol016_tropicalagricult1618ceyl#1897-04#030#7				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G066	P001069	mention	2	vol016_tropicalagricult1618ceyl#1897-04#080#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G066	P001069	mention	3	vol016_tropicalagricult1618ceyl#1897-04#030#1				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G067	P001085	person			y	proposed	Q3140471			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G067	P001085	mention	0	vol031_tropicalagricul311908ceyl#1908-08#027#28				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G067	P001085	mention	1	vol044_lbg-tropicalagricultvol-xliv0000unse-e6v7#1915-06#033#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G067	P001085	mention	2	vol059_tropicalagricult0059unse#1922-07#010#22				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G067	P001085	mention	3	vol045_lbg-630-5-tag-v-45#1915-10#037#7				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G068	P001092	person			mixed	none	none		There's a lot going on here. Not sure why a "Rev. Williams" is mentioned in the summary, as that is very unlikely to be the J. P. Williams in these mentions. The 1902 mention, "My old friend Mason gave me a letter of introduction (which I asked for) to Mr Williams; the letter to Mr John Williams introduced me to Mr Williams", further down the page says "W. A. Williams" and the Jr. is likely his son, and they seem to be planters at Uva, so don't seem related to the seedsman. Also, the QID link cites an author for a Popular Mechanics article in 1928 that was written by Captain J. P. Williams, whose dates don't line up with the seedsman's, so doesn't seem to be the same person. The seedsman seems to be associated with this link: https://www.historyofceylontea.com/tea-planters/planters-registry/william-j-p--11113367.html but I'm not 100% sure. Overall, nothing strong to go on here, but there are definitely multiple people in these mentions.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G068	P001092	mention	0	vol021_tropicalagricult2119ceyl#1902-01#018#185				2		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G068	P001092	mention	1	vol018_tropicalagricult1818ceyl#1898-09#162#13				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G068	P001092	mention	2	vol019_tropicalagricult1918ceyl#1899-08#177#17				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G068	P001092	mention	3	vol011_tropicalagricult1118ceyl#1892-01#097#105				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G069	P001108	person			y	proposed	Q106143		Easiest one so far.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G069	P001108	mention	0	vol008_tropicalagricult8188ceyl#1888-09#083#10				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G069	P001108	mention	1	vol010_tropicalagricult1018ceyl#1891-03#086#16				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G069	P001108	mention	2	vol014_tropicalagricult1418ceyl#1895-01#122#22				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G069	P001108	mention	3	vol018_tropicalagricult1818ceyl#1898-10#051#5				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G070	P001109	person			y	none	none		All of these mentions are for Alexander "Sandy" Brown,  the Kandy coffee pioneer and author of the Coffee Planter's Manual. He has no Wikidata entry, but his book does: https://www.wikidata.org/wiki/Q51457121 	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G070	P001109	mention	0	vol014_tropicalagricult1418ceyl#1894-09#001#109				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G070	P001109	mention	1	vol013_tropicalagricult1318ceyl#1893-07#129#27				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G070	P001109	mention	2	vol023_tropicalagricult2319ceyl#1903-11#001#32				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G070	P001109	mention	3	vol015_tropicalagricult1518ceyl#1895-11#033#20				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G071	P001145	person			y	proposed	Q31090518			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G071	P001145	mention	0	vol015_tropicalagricult1518ceyl#1895-11#161#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G071	P001145	mention	1	vol005_tropicalagricult18851886colo#1885-08#001#130				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G071	P001145	mention	2	vol005_tropicalagricult18851886colo#1885-08#002#2				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G071	P001145	mention	3	vol011_tropicalagricult1118ceyl#1892-05#102#32				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G072	P001172	person			mixed	none	none		There seem to be two people mixed up here. General Cotton seems to be one of two brothers; either Sir Arthur Cotton https://www.wikidata.org/wiki/Q4798342 or Major-General Frederick Conyers Cotton https://www.wikidata.org/wiki/Q55881892 both were engineers and worked in Madras. It's hard to say which is the one being referenced, but my money is on Frederick because of his military title. The John Cottons aren't distinguishable. There was a Cotton family in Nuwara Eliya, with at least two Johns. https://kabristan.org.uk/kabristan-indexes/sri-lanka-indexes/66-sri-lanka-formerly-ceylon-births-baptisms-indexes/ceylon-births-baptisms-sri-lanka-nuwara-eliya/1145-nuwara-eliya-birthbaptism-records-ceylon-sri-lanka-c but I can't narrow it down any further.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G072	P001172	mention	0	vol034_tropicalagricul341910ceyl#1910-06#030#16				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G072	P001172	mention	1	vol045_lbg-630-5-tag-v-45#1915-09#044#76				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G072	P001172	mention	2	vol023_tropicalagricult2319ceyl#1903-12#052#6				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G072	P001172	mention	3	vol020_tropicalagricult2019ceyl#1900-10#086#25				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G073	P001176	person			y	proposed	Q77176639			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G073	P001176	mention	0	vol090_iss02_tropical-agriculturist-1938-02-90-2#1938-02#012#25				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G073	P001176	mention	1	vol092_tropical-agriculturist-1939-06-92#1939-06#013#116				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G073	P001176	mention	2	vol095_iss02_tropical-agriculturist-1940-08-95-2#1940-08#014#21				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G073	P001176	mention	3	vol092_tropical-agriculturist-1939-02-92#1939-02#014#27				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G074	P001179	person			mixed	other	Q335230		Two separate Lord Elgins are present in these mentions and none are the 7th Earl in the provided QID. The 1885 and 1883 mentions are the 8th Earl, James Bruce, https://www.wikidata.org/wiki/Q335230 because "Laurence Oliphant's account of Lord Elgin's mission" is Oliphant's narrative of the 1857–59 China and Japan mission, and becaus e"the Yangtse-kiang had just been opened under Lord Elgin's Treaty" in 1861 and the Treaty of Tientsin (1858) opened the Yangtze ports. The 1907 and 1894 mentions are his son, Victor Bruce, 9th Earl, https://www.wikidata.org/wiki/Q336771 because Victor was Colonial Secretary 1905-1908 and Victor was the new Viceroy dealing with the Indian mints closing to silver.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G074	P001179	mention	0	vol005_tropicalagricult18851886colo#1885-08#004#14				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G074	P001179	mention	1	vol002_tropicalagricult18821883colo#1883-06#065#2				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G074	P001179	mention	2	vol028_tropicalagricul281907ceyl#1907-03#010#26				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G074	P001179	mention	3	vol013_tropicalagricult1318ceyl#1894-01#056#43				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G075	P001223	person			y	other	Q122488257		It seems highly likely that Q122488257 is the correct C.B. Antram, as he was a noted entomologist and is the author of the mentioned book. I couldn't confirm that he was the entomologist to the Indian Tea Association, though, hence the lack of 'certain'.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G075	P001223	mention	0	vol030_tropicalagricul301908ceyl#1908-03#015#2				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G075	P001223	mention	1	vol034_tropicalagricul341910ceyl#1910-01#025#24				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G075	P001223	mention	2	vol032_tropicalagricul321909ceyl#1909-02#020#0				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G075	P001223	mention	3	vol035_tropicalagricul351910ceyl#1910-07#022#0				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G076	P001240	person			y	proposed	Q5341724			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G076	P001240	mention	0	vol001_tropicalagricult1188ceyl#1881-09#082#6				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G076	P001240	mention	1	vol007_tropicalagricult7188ceyl#1887-12#025#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G076	P001240	mention	2	vol006_tropicalagricult18861887colo#1887-02#109#2				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G076	P001240	mention	3	vol004_tropicalagricult18841885colo#1884-10#056#16				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G077	P001251	person			y	none	none		I believe these are all Dr. H. Warth, D.Sc. (Tübingen), a German-trained geologist in Indian government service. He worked the Punjab Salt Range mines (hence the 1886 Dandot coal estimate) and later was Deputy Superintendent of the Geological Survey of India, based in Madras in the 1890s, which fits the 1892–93 mentions of him as Officiating Superintendent of the Central Museum. https://archive.org/details/in.ernet.dli.2015.23112 https://www.rruff.net/doclib/MinMag/Volume_11/11-53-311.pdf The 1898 mention of his Instructorship of Natural Sciences at the Dehra Dun Forest School seems likely to be him too, but I couldn't find anything confirming he taught there. I can't find his first name, and there's no Wikidata entry for him, only a few Nature notes credited to "H. Warth."	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G077	P001251	mention	0	vol006_tropicalagricult18861887colo#1886-09#053#1				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G077	P001251	mention	1	vol017_tropicalagricult1718ceyl#1898-03#004#32				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G077	P001251	mention	2	vol012_tropicalagricult1218ceyl#1893-04#052#7				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G077	P001251	mention	3	vol012_tropicalagricult1218ceyl#1892-07#032#0				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G078	P001254	person			mixed	proposed	Q5921151		There are two people here, brothers. The 1888 and 1892 mentions are Colonel Sir Howard Vincent, MP for Sheffield Central https://www.wikidata.org/wiki/Q5921151 The 1888 one is his speech against the tea duty in the Commons, almost word for word: https://api.parliament.uk/historic-hansard/commons/1888/apr/26/committee The "Chancellor of the Exchequer" in the summary seems to come from that debate, not a separate person. The 1894 mention, "Vincent's Forest Report, Sess. Papers 1882," is his brother F. D'A. Vincent, who wrote the 1882 report on the Ceylon forests https://indianforester.co.in/index.php/indianforester/article/view/13539 He seems to be Sir Frederick D'Abernon Vincent, 15th Bt., listed as "with the Forest Department at India" https://www.thepeerage.com/p23310.htm#i233093 who has a genealogy-only Wikidata entry, https://www.wikidata.org/wiki/Q75595478	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G078	P001254	mention	0	vol013_tropicalagricult1318ceyl#1894-01#011#8				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G078	P001254	mention	1	vol007_tropicalagricult7188ceyl#1888-06#109#7				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G078	P001254	mention	2	vol011_tropicalagricult1118ceyl#1892-03#039#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G078	P001254	mention	3	vol011_tropicalagricult1118ceyl#1892-03#070#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G079	P001263	person			y	none	none		I think these are all Johannes (J. H.) van Leenhoff (c.1873–1935), a Dutch tobacco expert who had worked for the Deli Maatschappij on Sumatra, advised tobacco planters in Natal from 1899, was Tobacco Expert at the Porto Rico Agricultural Experiment Station in 1903–4 https://archive.org/details/tobaccoinvestiga00venl and later chief of the Tobacco Division of the Transvaal Department of Agriculture, Pretoria. He reported on the Maha Illupalama experiment while in Ceylon in 1911. http://resolver.kb.nl/resolve?urn=MMKB23:001500194:mpeg21:a00052 His death notice: http://resolver.kb.nl/resolve?urn=MMSAB03:000066335:mpeg21:a0060 The 1899 Sumatra seeds mention probably fits him, since a 1900 Dutch consular report places an ex-Deli "J. M. van Leenhoff" in Natal from mid-1899, http://resolver.kb.nl/resolve?urn=MMKB19:000907040:mpeg21:a00025 but there was another J. M. van Leenhoff with a Deli career who died in Batavia in 1937, so I can't be fully certain. No Wikidata entry.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G079	P001263	mention	0	vol019_tropicalagricult1918ceyl#1899-11#007#18				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G079	P001263	mention	1	vol086_dli-ernet-229228#1936-07#009#8				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G079	P001263	mention	2	vol037_tropicalagricul371911ceyl#1911-08#029#159				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G079	P001263	mention	3	vol035_tropicalagricul351910ceyl#1910-12#024#87				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G080	P001392	person			y	proposed	Q2587569			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G080	P001392	mention	0	vol020_tropicalagricult2019ceyl#1900-10#165#26				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G080	P001392	mention	1	vol019_tropicalagricult1918ceyl#1900-05#002#113				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G080	P001392	mention	2	vol034_tropicalagricul341910ceyl#1910-03#015#16				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G080	P001392	mention	3	vol006_tropicalagricult18861887colo#1887-02#109#12				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G081	P001403	person			mixed	none	none		I think there are two people here. The 1883 and 1884 mentions are W. Prowett Ferdinands, a Colombo correspondent who wrote several letters to the Observer/T.A. in 1882–84 on Liberian coffee in the Kalutara district, arrowroot, cassava, and similar products, and who imported a sample of Manila coffee in 1882. https://archive.org/details/tropicalagricult18821883colo He may be the W. P. Ferdinands listed as a Proctor in Colombo (1878) and Kegalla (1891) in the Ceylon directories, https://archive.org/details/plantingdirectoryceylon1891 but I can't confirm that. The 1900 "W. Ferdinands" is one of the forestry students trained c.1898–1900, https://archive.org/details/tropicalagricult1718ceyl and is very unlikely to be the same man, who was writing from experience in 1883. No Wikidata entry for either.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G081	P001403	mention	0	vol002_tropicalagricult18821883colo#1883-05#009#1				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G081	P001403	mention	1	vol020_tropicalagricult2019ceyl#1900-12#128#14				2		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G081	P001403	mention	2	vol002_tropicalagricult18821883colo#1883-05#053#17				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G081	P001403	mention	3	vol003_tropicalagricult18831884colo#1884-03#087#26				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G082	P001458	person			?	other	Q75883019		I think these are Herbert M. Darby (b. 1872), a Selangor planter who attended the Selangor Planters' Association and United Planters' Association of the F.M.S. meetings and was later the UPA's Honorary Secretary, signing their Sixth Annual Report with E. V. Carey. https://archive.org/details/agriculturalbull02unse His older brother Henry d'Esterre Darby, who co-founded Sime, Darby & Co. in 1910, https://en.wikipedia.org/wiki/Sime_Darby was also a member and appears as "H. d'E. Darby" in the 1899 minutes, so the 1900 "Mr. Darby" who proposed the vote of thanks could be either brother. Herbert has a genealogy-only Wikidata entry, https://www.wikidata.org/wiki/Q75883019 with family details here: https://www.thepeerage.com/p37844.htm	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G082	P001458	mention	0	vol019_tropicalagricult1918ceyl#1900-05#086#15				3		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G082	P001458	mention	1	vol022_tropicalagricult2219ceyl#1902-09#069#14				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G082	P001458	mention	2	vol019_tropicalagricult1918ceyl#1899-11#031#24				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G082	P001458	mention	3	vol018_tropicalagricult1818ceyl#1898-08#105#9				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G083	P001498	person			mixed	other	Q5415515		The listed QID is an 18th-century Irish landscape painter, so definitely not our Pugh. Three of the mentions (1885, 1896, 1914) cite the Rothamsted work of Lawes, Gilbert and Pugh on the sources of nitrogen in plants, which is Evan Pugh, later the first president of Penn State. https://www.wikidata.org/wiki/Q5415515 The 1938 mention is a different person, a co-author with J. B. Hutchinson and V. G. Panse on Indian crop research, who seems to be B. M. Pugh based on a 1938 paper he co-wrote with Hutchinson. https://doi.org/10.1111/j.1469-1809.1938.tb02165.x I couldn't find any further information or a Wikidata entry for him.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G083	P001498	mention	0	vol042_lbg-630-5-tag-v-42#1914-04#044#2				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G083	P001498	mention	1	vol090_iss06_tropical-agriculturist-1938-06-90-6#1938-06#015#28				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G083	P001498	mention	2	vol016_tropicalagricult1618ceyl#1896-07#150#24				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G083	P001498	mention	3	vol005_tropicalagricult18851886colo#1885-10#040#3				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G084	P001504	person			y	proposed	Q4385599			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G084	P001504	mention	0	vol009_tropicalagricult9188ceyl#1890-04#057#23				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G084	P001504	mention	1	vol007_tropicalagricult7188ceyl#1888-04#078#8				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G084	P001504	mention	2	vol016_tropicalagricult1618ceyl#1896-09#014#68				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G084	P001504	mention	3	vol003_tropicalagricult18831884colo#1883-09#056#19				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G085	P001510	person			?	proposed	Q76004		The 1914 bark-ringing mention could have been his father Theodor, who was known for ringing experiments, but it's quoted from L. A. Boodle in the Kew Bulletin, who cites Robert Hartig's 1891 Lehrbuch der Anatomie und Physiologie der Pflanzen, where Hartig describes the forked-pine experiment as his own. https://archive.org/details/lehrbuchderanato00hart	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G085	P001510	mention	0	vol010_tropicalagricult1018ceyl#1890-10#043#36				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G085	P001510	mention	1	vol019_tropicalagricult1918ceyl#1900-02#050#2				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G085	P001510	mention	2	vol043_lbg-tropicalagricultvol-xliii0000unse-c5y3#1914-10#048#6				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G085	P001510	mention	3	vol014_tropicalagricult1418ceyl#1894-12#040#1				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G086	P001517	person			y	other	Q18528514		The listed QID is Stuart, based on his own ODNB record (https://doi.org/10.1093/ref:odnb/56588, "Cranston, Stuart (1848–1921), tea dealer and tea-room proprietor"), but the Wikidata description and dates (1849–1934) are wrongly copied from his sister Kate's entry.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G086	P001517	mention	0	vol011_tropicalagricult1118ceyl#1891-11#127#0				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G086	P001517	mention	1	vol015_tropicalagricult1518ceyl#1896-04#002#254				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G086	P001517	mention	2	vol004_tropicalagricult18841885colo#1885-01#188#4				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G086	P001517	mention	3	vol012_tropicalagricult1218ceyl#1892-11#064#3				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G087	P001541	person			y	proposed	Q58806			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G087	P001541	mention	0	vol002_tropicalagricult18821883colo#1883-01#017#7				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G087	P001541	mention	1	vol004_tropicalagricult18841885colo#1884-09#034#2				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G087	P001541	mention	2	vol004_tropicalagricult18841885colo#1884-09#034#9				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G087	P001541	mention	3	vol018_tropicalagricult1818ceyl#1899-03#004#42				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G088	P001550	person			y	other	Q4723069		These are all Sir Alfred Lewis Jones, the Liverpool shipowner (Elder Dempster), first President of the British Cotton Growing Association, who also ran the Jamaica fruit trade. https://www.wikidata.org/wiki/Q4723069	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G088	P001550	mention	0	vol032_tropicalagricul321909ceyl#1909-06#013#11				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G088	P001550	mention	1	vol013_tropicalagricult1318ceyl#1894-01#141#10				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G088	P001550	mention	2	vol034_tropicalagricul341910ceyl#1910-02#007#2				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G088	P001550	mention	3	vol021_tropicalagricult2119ceyl#1902-04#011#19				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G089	P001640	person			y	proposed	Q333111		The 1908 mention gives the department's re-establishment by Lord Ripon as 1886 (1866 in the archive.org scan), but it was actually reconstituted in 1881, during his viceroyalty. https://archive.org/details/imperialgazettee04grea	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G089	P001640	mention	0	vol014_tropicalagricult1418ceyl#1894-12#031#14				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G089	P001640	mention	1	vol013_tropicalagricult1318ceyl#1893-08#027#35				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G089	P001640	mention	2	vol012_tropicalagricult1218ceyl#1893-06#111#3				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G089	P001640	mention	3	vol030_tropicalagricul301908ceyl#1908-03#022#7				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G090	P001649	person			y	none	none		All of these are P. C. Dedigama, Ratemahatmaya of Beligal Korale in Kegalla District, listed as such in Ferguson's Ceylon Directory 1920–21. https://archive.org/details/fergusonsceylondirectory1920 By the 1944 Ferguson's Directory he had died, as the Dedigama Group estate is listed under "Heirs of the late P. C. Dedigama," and a U. B. Dedigama was Ratemahatmaya of Beligal Korale. I couldn't find any other biographical information or a Wikidata entry.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G090	P001649	mention	0	vol061_tropicalagricult0061unse#1923-11#010#42				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G090	P001649	mention	1	vol062_lbg-630-5-tag-v-62#1924-05#009#8				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G090	P001649	mention	2	vol066_iss01_tropical-agriculturist-1926-01-66-1#1926-01#009#10				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G090	P001649	mention	3	vol046_lbg-630-5-tag-v-46#1921-03#005#47				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G091	P001667	person			y	other	Q11378		Why was this included? This isn't a person, this is a deity. I've added the QID for the deity just in case, but yeah, this is odd.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G091	P001667	mention	0	vol021_tropicalagricult2119ceyl#1902-03#001#28				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G091	P001667	mention	1	vol018_tropicalagricult1818ceyl#1899-06#159#9				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G091	P001667	mention	2	vol007_tropicalagricult7188ceyl#1888-01#121#82				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G091	P001667	mention	3	vol038_tropicalagricul381912ceyl#1912-04#017#5				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G092	P001734	person			y	proposed	Q5396128			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G092	P001734	mention	0	vol030_tropicalagricul301908ceyl#1908-02#014#46				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G092	P001734	mention	1	vol018_tropicalagricult1818ceyl#1898-09#170#12				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G092	P001734	mention	2	vol086_dli-ernet-229228#1936-01#026#40				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G092	P001734	mention	3	vol064_lbg-630-5-tag-v-64#1925-05#003#14				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G093	P001744	person			mixed	other	Q5491574		Most mentions are F. H. King, the Wisconsin soil scientist (Farmers of Forty Centuries, Soil Management), https://www.wikidata.org/wiki/Q5491574. The 1883 mention is "the Fire King", a stage performer, not a person named King at all. The summary also has a Falconer King, City Analyst in Edinburgh, which is a different person, though I didn't see a snippet for him.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G093	P001744	mention	0	vol049_iss03_tropical-agriculturist-1917-09-49-3#1917-09#011#9				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G093	P001744	mention	1	vol049_iss03_tropical-agriculturist-1917-09-49-3#1917-09#010#10				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G093	P001744	mention	2	vol003_tropicalagricult18831884colo#1883-07#038#7				1		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G093	P001744	mention	3	vol090_iss04_tropical-agriculturist-1938-04-90-4#1938-04#014#31				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G094	P001819	person			y	other	Q109675924		All mentions are Octave Collet, the Belgian rubber writer who went to Sumatra in 1887, later lived at Deli and promoted Belgian rubber companies there, and visited Ceylon in 1904. His obituary is in De Locomotief 1929, http://resolver.kb.nl/resolve?urn=MMKB23:001714031:mpeg21:a00171:ocr, and his 1903 rubber book is at https://archive.org/details/bub_gb_WygaAAAAYAAJ. The Wikidata item is very bare (Brussels, fl. 1903, one object in the Liemers Museum), but it fits him and I don't think there's another Octave Collet.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G094	P001819	mention	0	vol031_tropicalagricul311908ceyl#1908-08#030#138				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G094	P001819	mention	1	vol023_tropicalagricult2319ceyl#1904-06#028#31				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G094	P001819	mention	2	vol023_tropicalagricult2319ceyl#1904-05#075#2				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G094	P001819	mention	3	vol023_tropicalagricult2319ceyl#1904-06#101#11				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G095	P001822	person			y	proposed	Q19877827			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G095	P001822	mention	0	vol032_tropicalagricul321909ceyl#1909-01#043#39				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G095	P001822	mention	1	vol015_tropicalagricult1518ceyl#1895-07#156#25				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G095	P001822	mention	2	vol015_tropicalagricult1518ceyl#1895-09#123#7				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G095	P001822	mention	3	vol015_tropicalagricult1518ceyl#1895-12#157#19				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G096	P001827	person			y	proposed	Q741104		All mentions cite Hendrik van Rheede's Hortus Malabaricus. The 1886 "Manilkara of Rheede" doesn't name the book, but Manilkara is one of his Hortus Malabaricus names.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G096	P001827	mention	0	vol027_tropicalagricul271906ceyl#1906-07#014#17				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G096	P001827	mention	1	vol018_tropicalagricult1818ceyl#1899-04#006#222				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G096	P001827	mention	2	vol001_tropicalagricult1188ceyl#1882-03#150#14				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G096	P001827	mention	3	vol005_tropicalagricult18851886colo#1886-04#034#19				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G097	P001837	person			y	none	none		All mentions seem to be Thomas Gidden, planter, manager of Campion, Bogawantalawa (Ceylon Handbook 1902–06, https://archive.org/details/ceylonhandbook1904) and later a visiting agent. In 1904 he was visiting for the Kandapolla Tea Co. while Mooyart Denison was on furlough, and by 1920 he was F.R.C.I. and a director of Galaha Ceylon Tea Estates (https://archive.org/details/fergusonsceylondirectory1920). He was at Katooloya, Maturata in 1891 (https://archive.org/details/plantingdirectoryceylon1891). There's a later J. Arthur Gidden, but none of these mentions are him. No Wikidata entry for him though.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G097	P001837	mention	0	vol019_tropicalagricult1918ceyl#1900-05#128#306				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G097	P001837	mention	1	vol023_tropicalagricult2319ceyl#1904-06#056#19				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G097	P001837	mention	2	vol020_tropicalagricult2019ceyl#1900-09#160#286				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G097	P001837	mention	3	vol019_tropicalagricult1918ceyl#1900-04#117#304				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G098	P001849	person			mixed	none	none		W. N. Evans of the Tanners' Laboratory, Taunton, practical tanning authority in the 1880s (1882 letter, 1883); possibly William Nathaniel Evans, Colyton tanner around 1850–60 (https://www.leathermag.com/analysis/devon-leather/), but I can't confirm that. The 1893 gambir "Mr. Evans" is probably him. The 1881 "Mr. Evans the gold-miner" in Ceylon is someone else. The proposed QID is a modern American chemist (William J. Evans, UC Irvine), so wrong. No Wikidata entry for the correct Mr. Evans.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G098	P001849	mention	0	vol001_tropicalagricult1188ceyl#1881-08#096#1				2		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G098	P001849	mention	1	vol012_tropicalagricult1218ceyl#1893-05#039#10				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G098	P001849	mention	2	vol002_tropicalagricult18821883colo#1883-06#100#7				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G098	P001849	mention	3	vol001_tropicalagricult1188ceyl#1882-05#056#12				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G099	P001855	person			y	none	none		"W. T. McK." could be Walter Turing Mackenzie, ex-Ceylon planter (W. T. Mackenzie, Le Vallon, Pussellawa in the 1878 directory, https://archive.org/details/plantingdirectindiaceylon1878), later administrator of estates in Serdang/Deli. He wrote to the Deli Courant as "W. Turing Mackenzie" in 1898 (http://resolver.kb.nl/resolve?urn=MMKB15:000011036:mpeg21:a00016:ocr) and left Baloewa, Serdang for Europe in Jan 1904 (http://resolver.kb.nl/resolve?urn=ddd:010321188:mpeg21:a0012:ocr). I think he's the Walter Turing Mackenzie (1856–1919), son of Bishop Henry Mackenzie, in https://www.wikidata.org/wiki/Q76062951, but that's a genealogy-only item with no occupation, so the link rests on the full name and dates fitting. This one was tough since he doesn't give his full last name, but the links hold up.	487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G099	P001855	mention	0	vol002_tropicalagricult18821883colo#1882-08#124#15				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G099	P001855	mention	1	vol023_tropicalagricult2319ceyl#1903-09#045#2				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G099	P001855	mention	2	vol018_tropicalagricult1818ceyl#1898-12#030#21				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G099	P001855	mention	3	vol023_tropicalagricult2319ceyl#1903-09#042#28				4		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G100	P001857	person			y	proposed	Q15072961			487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G100	P001857	mention	0	vol080_dli-ernet-229226#1933-01#021#1				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G100	P001857	mention	1	vol057_in-ernet-dli-2015-230764#1921-10#007#2				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G100	P001857	mention	2	vol059_tropicalagricult0059unse#1922-11#005#32				5		487.2	2026-12-17T20:28:57.572Z
+14a933f83ec5	Jessica	G100	P001857	mention	3	vol051_iss06_tropical-agriculturist-1918-12-51-6#1918-12#001#15				5		487.2	2026-12-17T20:28:57.572Z

@@ -9,9 +9,15 @@ ids). Deterministic CPU code; `python3 build_profiles.py` rebuilds the profiles 
 use article counts (`articles`) for prevalence. **What a profile is.** A proposed grouping of records, not a
 verified historical individual: 38,577 profiles (30,514 named, 8,063 surname pools).
 
-**Status.** Nothing here has been checked by a person yet. "model_adjudicated" means a model's decision.
-The RA evaluation (`gold/`) measures the pipeline; its results are scored with `gold/score_gold.py` and do
-not change the outputs until corrections are reviewed and applied in a new version.
+**Status.** The human evaluation is done: **Jessica** (research assistant) checked the frozen gold sample of 100
+people and 400 passages (dataset `14a933f83ec5`; 8.1 active hours; her export is `gold/returns/`, the scored
+report `gold/results/`). Result, grounding: asserted QIDs 49/50 right (model-adjudicated 15/15, first-pass
+automatic 34/35); but she found 14 of 40 unlinked people in Wikidata, so recall is the weak side. Grouping:
+she judged 20 of 100 profiles to mix two or more people (the model had flagged 4). Passages linked by surname
+alone across the journal were the weakest links (80% for the "most frequent person" rule). Nothing in the
+outputs has been changed by her answers yet; "model_adjudicated" still means a model's decision. Corrections
+go into a new version with her decisions labelled as human. Minting new Wikidata items is a later, separate
+step for significant people only, after checking every name form and splitting mixed profiles.
 Version 1 (as reviewed on 2026-10-06, `tropical-project-review-2026-10-06.md`) is git tag
 `persons-v1-reviewed`. Version 2 fixes the two defects that review confirmed (see below); tests:
 `python3 -m pytest ner/persons/tests -q`.
