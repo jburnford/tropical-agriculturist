@@ -1,0 +1,138 @@
+# Places named often in The Tropical Agriculturist that neither curated_economist_places.tsv nor the Imperial
+# Careers places table covers. Every QID was returned by WikidataMCP vector search (ground_places.py, and
+# follow-up queries with context) and accepted by eye on its label and description, 2026-12-21.
+name_as_printed	qid	wd_label
+Central Province	Q190716	Central Province, Sri Lanka
+Western Province	Q856686	Western Province, Sri Lanka
+Northern Province	Q598745	Northern Province, Sri Lanka
+Eastern Province	Q1046126	Eastern Province, Sri Lanka
+North-Western Province	Q876339	North Western Province, Sri Lanka
+North Western Province	Q876339	North Western Province, Sri Lanka
+Southern Province	Q876308	Southern Province, Sri Lanka
+North-Central Province	Q1057124	North Central Province, Sri Lanka
+North Central Province	Q1057124	North Central Province, Sri Lanka
+Uva Province	Q876293	Uva Province
+Sabaragamuwa Province	Q853272	Sabaragamuwa Province
+Sabaragamuwa	Q853272	Sabaragamuwa Province
+Hakgala	Q5640438	Hakgala
+Maskeliya	Q12986982	Maskeliya
+Dumbara	Q27455267	Dumbara
+Diyatalawa	Q3032657	Diyatalawa
+Nawalapitiya	Q3536138	Nawalapitiya
+Pussellawa	Q7261927	Pussellawa
+Udapussellawa	Q7876837	Uda Pussellawa
+Uda Pussellawa	Q7876837	Uda Pussellawa
+Dolosbage	Q5289578	Dolosbage
+Ambagamuwa	Q4740941	Ambagamuwa
+Kotmale	Q6434136	Kotmale
+Rakwana	Q7286836	Rakwana
+Lindula	Q6552950	Lindula
+Passara	Q28653519	Passara
+Bandarawela	Q4854443	Bandarawela
+Kadugannawa	Q6345741	Kadugannawa
+Maturata	Q6791993	Maturata
+Hewaheta	Q15223801	Hewaheta
+Ramboda	Q7289257	Ramboda
+Marawila	Q14207190	Marawila
+Ambalantota	Q4740974	Ambalantota
+Rangala	Q7292607	Rangala
+Wattegama	Q7974935	Wattegama
+Watawala	Q7973033	Watawala
+Talawakele	Q7678986	Talawakelle
+Talawakelle	Q7678986	Talawakelle
+Balangoda	Q804637	Balangoda
+Kelani Valley	Q27447572	Kelani Valley
+Jaffna Peninsula	Q2495624	Jaffna Peninsula
+Adam's Peak	Q60789	Adam's Peak
+Horton Plains	Q1630245	Horton Plains National Park
+Henaratgoda	Q16643901	Henarathgoda Botanical Garden
+Heneratgoda	Q16643901	Henarathgoda Botanical Garden
+Kogalla	Q2536094	Koggala
+Koggala	Q2536094	Koggala
+Nanuoya	Q6964408	Nanu Oya
+Nanu Oya	Q6964408	Nanu Oya
+Southern India	Q542146	South India
+South India	Q542146	South India
+Northern India	Q1058785	North India
+Nilgiris	Q10094	Nilgiri Mountains
+Cachar	Q42209	Cachar district
+Tinnevelly	Q213248	Tirunelveli
+Sylhet	Q2093352	Sylhet District
+Bangalore	Q1355	Bengaluru
+Coimbatore	Q9885	Coimbatore
+Ootacamund	Q9888	Ooty
+Coonoor	Q278964	Coonoor
+Alleppey	Q585026	Alappuzha
+Alleppe	Q585026	Alappuzha
+Poona	Q1538	Pune
+Tuticorin	Q41562	Thoothukudi
+Wynad	Q1364427	Wayanad district
+Wynaad	Q1364427	Wayanad district
+Tanjore	Q41496	Thanjavur
+Trichinopoly	Q207754	Tiruchirappalli
+Jubbulpore	Q200878	Jabalpur
+Kangra Valley	Q6362863	Kangra Valley
+Kangra	Q662868	Kangra
+Kumaon	Q2299057	Kumaon division
+Bihar	Q1165	Bihar
+Deccan	Q169966	Deccan Plateau
+Himalayas	Q5451	Himalayas
+Terai	Q1133636	Terai
+Central Provinces	Q521864	Central Provinces
+United Provinces	Q3634604	United Provinces
+North-Western Provinces	Q138521	North-Western Provinces
+Bombay Presidency	Q891827	Bombay Presidency
+Upper Burma	Q1936648	Upper Burma
+British Burma	Q2376315	British rule in Myanmar
+Pegu	Q800122	Bago
+Malay Peninsula	Q18758	Malay Peninsula
+Dutch East Indies	Q188161	Dutch East Indies
+Netherlands India	Q188161	Dutch East Indies
+Buitenzorg	Q10393	Bogor
+Celebes	Q3812	Sulawesi
+Acheen	Q1823	Aceh
+Hankow	Q1208250	Hankou
+Foochow	Q68481	Fuzhou
+Yokohama	Q38283	Yokohama
+Philippine Islands	Q928	Philippines
+Asia	Q48	Asia
+Central Asia	Q27275	Central Asia
+Far East	Q42225	Far East
+Caucasus	Q18869	Caucasus
+West Africa	Q4412	West Africa
+British Central Africa	Q2642989	British Central Africa Protectorate
+British East Africa	Q876185	East Africa Protectorate
+Algeria	Q262	Algeria
+Madeira	Q26253	Madeira
+Socotra	Q82859	Socotra
+British Empire	Q8680	British Empire
+Britain	Q145	United Kingdom
+Mincing Lane	Q6863364	Mincing Lane
+Sweden	Q34	Sweden
+Norway	Q20	Norway
+Netherlands	Q55	Netherlands
+Southern Europe	Q27449	Southern Europe
+Mannheim	Q2119	Mannheim
+Genoa	Q1449	Genoa
+Milan	Q490	Milan
+United States of America	Q30	United States
+California	Q99	California
+Florida	Q812	Florida
+Texas	Q1439	Texas
+Louisiana	Q1588	Louisiana
+South Carolina	Q1456	South Carolina
+Virginia	Q1370	Virginia
+New Jersey	Q1408	New Jersey
+Boston	Q100	Boston
+Porto Rico	Q1183	Puerto Rico
+Puerto Rico	Q1183	Puerto Rico
+Havana	Q1563	Havana
+Kingston	Q34692	Kingston, Jamaica
+Bolivia	Q750	Bolivia
+Argentina	Q414	Argentina
+Chile	Q298	Chile
+Paraguay	Q733	Paraguay
+Andes	Q5456	Andes
+Ceara	Q40123	Ceará
+Victoria	Q36687	Victoria (Australia)
+Malabar Coast	Q473181	Malabar Coast

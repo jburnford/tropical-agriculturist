@@ -1,0 +1,344 @@
+# Places from the Imperial Careers knowledge graph (~/col_matching, data/kg/graph_stage3/places.jsonl) that the
+# entity extraction names in at least 40 articles. QIDs as grounded there; labels read by eye 2026-12-21.
+name_as_printed	qid	wd_label	match_type	articles_named
+Ceylon	Q918153	Ceylon	manifest	20617
+India	Q129286	Indian Empire (British Raj)	manifest_reground	10570
+London	Q84	London	mcp_verified	9152
+Colombo	Q35381	Colombo	mcp_verified	6682
+China	Q29520	China	mcp_verified	4512
+England	Q21	England	mcp_verified	4440
+Java	Q3757	Java	mcp_unverified	4195
+United States	Q30	United States	mcp_unverified	3304
+Australia	Q408	Australia	manifest	2837
+Europe	Q46	Europe	mcp_unverified	2825
+Calcutta	Q1348	Calcutta	mcp_verified	2598
+Assam	Q17513379	Assam	curated_patch	2367
+Japan	Q17	Japan	mcp_unverified	2334
+Madras	Q1772596	Madras Presidency (Company)	manifest	2127
+Peradeniya	Q489744	Peradeniya	mcp_unverified	2087
+Kandy	Q203197	Kandy	mcp_verified	2022
+France	Q142	France	mcp_verified	1964
+Germany	Q183	Germany	mcp_unverified	1954
+Brazil	Q155	Brazil	mcp_unverified	1908
+United Kingdom	Q145	United Kingdom	mcp_verified	1760
+West Indies	Q920396	British West Indies	mcp_verified	1612
+New York	Q769668	New York Colony	manifest	1596
+Russia	Q159	Russia	mcp_unverified	1593
+Jamaica	Q2526023	Jamaica	manifest	1567
+Bombay	Q891827	Bombay Presidency (Company)	manifest	1547
+Singapore	Q4373718	Singapore Crown Colony	manifest_review	1460
+Mauritius	Q12053604	Mauritius	manifest	1416
+Jaffna	Q215277	Jaffna	mcp_verified	1377
+Nuwara Eliya	Q1340579	Nuwara Eliya	mcp_verified	1369
+Bengal	Q817165	Bengal Presidency (Company)	manifest	1304
+Burma	Q2376315	British rule in Myanmar	mcp_verified	1207
+Sumatra	Q3492	Sumatra	mcp_unverified	1173
+South America	Q18	South America	mcp_reuse_variant	1172
+Great Britain	Q23666	Great Britain	mcp_unverified	1091
+Canada	Q16	Canada	manifest_review	1081
+Queensland	Q28401203	Queensland	manifest	1071
+Africa	Q15	Africa	mcp_unverified	1040
+Mysore	Q266923	Mysore	curated_patch	1038
+Trinidad	Q116282722	Trinidad and Tobago Colony	manifest	1037
+Mexico	Q96	Mexico	mcp_unverified	1024
+Italy	Q38	Italy	mcp_unverified	992
+Galle	Q319366	Galle	mcp_verified	975
+Uva	Q876293	Uva Province	mcp_unverified	916
+South Africa	Q193619	Union of South Africa	curated_patch	891
+Badulla	Q390096	Badulla	mcp_verified	874
+Straits Settlements	Q376178	Straits Settlements	manifest	872
+Amsterdam	Q727	Amsterdam	mcp_unverified	864
+Anuradhapura	Q5724	Anuradhapura	mcp_verified	836
+Kurunegala	Q776887	Kurunegala	mcp_verified	826
+Darjeeling	Q169997	Darjeeling	mcp_unverified	824
+Matale	Q1540498	Matale	mcp_verified	815
+Paris	Q90	Paris	mcp_verified	810
+New Zealand	Q664	Dominion of New Zealand	manifest	801
+Borneo	Q36117	Borneo	mcp_unverified	797
+Natal	Q1301901	Colony of Natal	manifest	786
+Egypt	Q127861	Egypt	manifest_reground	784
+Batticaloa	Q810963	Batticaloa	mcp_verified	770
+Dimbula	Q5277189	Dimbula	mcp_unverified	739
+Malaya	Q871091	British Malaya	mcp_unverified	732
+Spain	Q29	Spain	mcp_unverified	719
+Madagascar	Q1019	Madagascar	mcp_unverified	718
+Ratnapura	Q508753	Ratnapura	mcp_verified	678
+New South Wales	Q18348382	New South Wales (Original)	manifest	676
+Trincomalee	Q323873	Trincomalee	mcp_verified	671
+Zanzibar	Q3574782	Zanzibar	manifest	669
+Penang	Q1150673	Penang	curated_patch	639
+Rangoon	Q37995	Rangoon	mcp_unverified	621
+Philippines	Q928	Philippines	mcp_unverified	615
+Fiji	Q5148320	Fiji	manifest	612
+Hambantota	Q1025283	Hambantota	mcp_unverified	587
+Puttalam	Q3088741	Puttalam	mcp_verified	576
+Belgium	Q31	Belgium	mcp_unverified	574
+Kalutara	Q1295530	Kalutara	mcp_verified	572
+Melbourne	Q3141	Melbourne	mcp_verified	566
+Turkey	Q43	Turkey	mcp_unverified	566
+Liverpool	Q24826	Liverpool	mcp_unverified	558
+Mannar	Q1280127	Mannar	mcp_unverified	530
+Scotland	Q22	Scotland	mcp_unverified	514
+Peru	Q419	Peru	mcp_unverified	507
+Haputale	Q3533257	Haputale	mcp_reuse_variant	503
+British Guiana	Q918126	British Guiana	manifest	482
+Seychelles	Q21821453	Seychelles	manifest	481
+Central America	Q27611	Central America	mcp_unverified	473
+Sydney	Q3130	Sydney	mcp_verified	472
+Aden	Q49910	Aden Colony	manifest_review	459
+Dikoya	Q5276565	Dikoya	mcp_unverified	455
+Siam	Q1081620	Siam	mcp_unverified	450
+Manila	Q1461	Manila	mcp_unverified	448
+Federated Malay States	Q1400154	Federated Malay States	manifest	439
+Madras Presidency	Q1772596	Madras Presidency (Company)	manifest	425
+Formosa	Q865	Taiwan (Formosa)	mcp_unverified	422
+Perak	Q188953	Perak	mcp_verified	421
+Cuba	Q241	Cuba	mcp_unverified	418
+Punjab	Q2629708	Punjab Province	manifest	412
+Ireland	Q22890	Ireland	mcp_verified	401
+Mozambique	Q889394	Portuguese Mozambique	mcp_unverified	398
+Chicago	Q1297	Chicago	mcp_unverified	373
+Negombo	Q668616	Negombo	mcp_verified	369
+Chilaw	Q2495639	Chilaw	mcp_verified	367
+Matara	Q13360574	Matara	mcp_verified	356
+Batavia	Q1199713	Batavia (Dutch East Indies)	mcp_unverified	354
+Hawaii	Q782	Hawaii	mcp_unverified	343
+Glasgow	Q4093	Glasgow	mcp_unverified	340
+Manchester	Q18125	Manchester	mcp_unverified	327
+Kew	Q188617	Kew Gardens	mcp_unverified	319
+North America	Q49	North America	mcp_unverified	319
+Selangor	Q189710	Selangor	mcp_verified	318
+Hong Kong	Q1054923	British Hong Kong	mcp_verified	317
+Shanghai	Q8686	Shanghai	mcp_unverified	317
+New Guinea	Q2645837	British New Guinea	manifest_review	316
+Barbados	Q63973349	Barbados Colony	manifest	311
+Persia	Q794	Iran (Persia)	mcp_unverified	310
+Straits	Q376178	Straits Settlements	manifest	307
+Venezuela	Q717	Venezuela	mcp_unverified	304
+Washington	Q61	Washington, D.C.	mcp_verified	292
+Berlin	Q64	Berlin	mcp_unverified	290
+Gampola	Q8264065	Gampola	mcp_unverified	288
+North Borneo	Q1147441	British North Borneo	manifest_review	287
+Nyassaland	Q1649306	Nyasaland	mcp_verified	284
+Para	Q39517	Para	mcp_unverified	276
+Colombia	Q739	Colombia	mcp_unverified	275
+South Australia	Q35715	South Australia	manifest	275
+Dominica	Q784	Dominica Colony	manifest	272
+Rio de Janeiro	Q8678	Rio de Janeiro	mcp_unverified	272
+Sabaragamuwa	Q853272	Sabaragamuwa Province	mcp_unverified	270
+Uganda	Q1097943	Uganda	manifest	270
+Western Australia	Q57676556	Western Australia	manifest	269
+Pemba	Q208664	Pemba Island	mcp_unverified	268
+Grenada	Q3116419	Grenada Colony	manifest	265
+Edinburgh	Q23436	Edinburgh	mcp_unverified	264
+Johore	Q183032	Johor	mcp_verified	258
+San Francisco	Q62	San Francisco	mcp_unverified	258
+Tasmania	Q5148519	Tasmania	manifest	255
+Canton	Q16572	Guangzhou (Canton)	mcp_unverified	252
+Switzerland	Q39	Switzerland	mcp_unverified	251
+Philadelphia	Q1345	Philadelphia	mcp_unverified	250
+Malta	Q6744657	Malta	manifest	245
+Marseilles	Q23482	Marseille	mcp_unverified	243
+Gold Coast	Q503623	British Gold Coast	manifest	222
+Australasia	Q45256	Australasia	mcp_unverified	220
+Brisbane	Q34932	Brisbane	mcp_unverified	219
+Cape Colony	Q370736	Cape Colony	mcp_verified	216
+Denmark	Q35	Denmark	mcp_unverified	211
+Cape of Good Hope	Q370736	Cape Colony	mcp_verified	210
+Malacca	Q7621163	Malacca Settlement	manifest	207
+British North Borneo	Q1147441	British North Borneo	manifest_review	199
+German East Africa	Q153963	German East Africa	mcp_verified	197
+Arabia	Q31945	Arabian Peninsula	mcp_unverified	194
+Sierra Leone	Q30059027	Sierra Leone Colony	manifest	194
+Aberdeen	Q36405	Aberdeen	mcp_unverified	192
+Cape	Q370736	Cape Colony (British)	manifest_reground	190
+Portugal	Q45	Portugal	mcp_unverified	190
+Moscow	Q649	Moscow	mcp_unverified	187
+Odessa	Q1874	Odesa	mcp_unverified	187
+Demerara	Q1185346	Demerara	manifest	185
+Kegalla	Q1968268	Kegalle	mcp_verified	184
+Lagos	Q472146	Lagos Protectorate	manifest_reground	184
+Kegalle	Q1968268	Kegalle	mcp_unverified	179
+Dehra Dun	Q199528	Dehradun	mcp_unverified	176
+Blantyre	Q188693	Blantyre	mcp_unverified	171
+Nyasaland	Q1649306	Nyasaland	mcp_verified	169
+Sandakan	Q137203	Sandakan	mcp_unverified	168
+Transvaal	Q1187978	Transvaal Colony	mcp_verified	166
+Sikkim	Q3960459	Sikkim	curated_patch	162
+Nicaragua	Q811	Nicaragua	mcp_unverified	161
+Rome	Q220	Rome	mcp_verified	160
+Adelaide	Q5112	Adelaide	mcp_verified	159
+Bahamas	Q21815597	Bahamas Colony	manifest	159
+Hatton	Q390564	Hatton	mcp_unverified	158
+Antwerp	Q12892	Antwerp	mcp_unverified	157
+Sicily	Q1460	Sicily	mcp_unverified	157
+Kuala Lumpur	Q1865	Kuala Lumpur	mcp_verified	156
+St. Petersburg	Q656	Saint Petersburg	mcp_unverified	155
+Cambridge	Q350	Cambridge	mcp_unverified	154
+Klang	Q856003	Klang	mcp_verified	145
+Mediterranean	Q4918	Mediterranean Sea	mcp_unverified	142
+Honduras	Q1643555	British Honduras	manifest	138
+Antigua	Q130386222	Antigua Colony	manifest	137
+St. Lucia	Q15238409	Saint Lucia Colony	manifest	135
+British Honduras	Q1643555	British Honduras	manifest	134
+St. Vincent	Q15240384	St. Vincent Colony	manifest_reground	131
+Panama	Q804	Panama	mcp_unverified	129
+Samoa	Q683	Samoa	mcp_unverified	128
+Sarawak	Q1658411	Sarawak	manifest_review	127
+Abyssinia	Q207521	Ethiopian Empire	mcp_verified	126
+Montserrat	Q13353	Montserrat	manifest	123
+Réunion	Q17070	Réunion	mcp_unverified	122
+Vienna	Q1741	Vienna	mcp_unverified	121
+Hungary	Q28	Hungary	mcp_unverified	120
+Kent	Q23298	Kent	mcp_unverified	120
+Honolulu	Q18094	Honolulu	mcp_unverified	119
+New Orleans	Q34404	New Orleans	mcp_unverified	119
+Greece	Q41	Greece	mcp_unverified	117
+Palestine	Q193714	Palestine	manifest	117
+Montreal	Q340	Montreal	mcp_unverified	116
+Vavuniya	Q1191330	Vavuniya	mcp_unverified	116
+Havre	Q42810	Le Havre	mcp_unverified	115
+Oudh	Q18129046	Oudh State	manifest	115
+Belfast	Q10686	Belfast	mcp_unverified	114
+Lancashire	Q23077	Lancashire	mcp_unverified	114
+Amoy	Q68744	Xiamen	mcp_unverified	113
+Mullaitivu	Q507144	Mullaitivu	mcp_unverified	111
+Simla	Q83786	Simla	mcp_unverified	110
+Tobago	Q185111	Tobago	mcp_verified	109
+Nile	Q3392	Nile	mcp_unverified	108
+Siberia	Q5428	Siberia	mcp_unverified	108
+Sudan	Q541455	Anglo-Egyptian Sudan	mcp_verified	108
+Persian Gulf	Q34675	Persian Gulf	mcp_unverified	107
+Wales	Q25	Wales	mcp_unverified	106
+Cape Town	Q5465	Cape Town	mcp_verified	105
+Cyprus	Q15240466	Cyprus	manifest	105
+Indo-China	Q185682	French Indochina	mcp_unverified	105
+Sind	Q7522091	Sind Province	manifest	104
+Basra	Q48195	Basra	mcp_unverified	101
+Yucatan	Q60176	Yucatán	mcp_unverified	101
+Brussels	Q239	Brussels	mcp_unverified	99
+Dambulla	Q377343	Dambulla	mcp_reuse_variant	99
+Zomba	Q219117	Zomba	mcp_unverified	99
+British West Indies	Q920396	British West Indies	mcp_verified	97
+Rhodesia	Q750583	Southern Rhodesia	mcp_verified	95
+Nigeria	Q2046345	Colony and Protectorate of Nigeria	manifest	93
+Toronto	Q172	Toronto	mcp_verified	93
+Province Wellesley	Q1861984	Seberang Perai (Province Wellesley)	mcp_verified	92
+Bordeaux	Q1479	Bordeaux	mcp_unverified	91
+Oxford	Q34217	Oxford	mcp_unverified	91
+Buenos Aires	Q1486	Buenos Aires	mcp_unverified	90
+Cairo	Q85	Cairo	mcp_unverified	90
+Harispattu	Q5657965	Harispattuwa Divisional Secretariat	mcp_unverified	88
+Liberia	Q1014	Liberia	mcp_unverified	88
+Mombasa	Q225641	Mombasa	mcp_unverified	88
+Tokyo	Q1490	Tokyo	mcp_unverified	88
+Central India	Q1053874	Central India Agency	mcp_unverified	86
+Stuttgart	Q1022	Stuttgart	mcp_unverified	86
+Syria	Q858	Syria	mcp_unverified	86
+Negri Sembilan	Q213893	Negeri Sembilan	mcp_verified	85
+Afghanistan	Q889	Afghanistan	mcp_unverified	84
+Lucknow	Q47916	Lucknow	mcp_unverified	83
+Suez Canal	Q899	Suez Canal	mcp_unverified	83
+West Coast of Africa	Q4412	West Africa	mcp_unverified	83
+Kenya	Q2538511	Kenya, Colony & Protectorate of	manifest	82
+Labuan	Q6420545	Labuan	manifest	82
+Durban	Q5468	Durban	mcp_verified	81
+Union of South Africa	Q193619	Union of South Africa	manifest	81
+Kalpitiya	Q14220105	Kalpitiya	mcp_unverified	79
+Naples	Q2634	Naples	mcp_unverified	78
+Constantinople	Q16869	Constantinople	mcp_unverified	77
+Bangkok	Q1861	Bangkok	mcp_unverified	74
+Guadeloupe	Q17012	Guadeloupe	mcp_unverified	74
+Black Sea	Q166	Black Sea	mcp_unverified	73
+Dublin	Q1761	Dublin	mcp_unverified	73
+Gambia	Q3557236	Gambia Colony	manifest	73
+Pahang	Q191346	Pahang	mcp_verified	73
+Lahore	Q11739	Lahore	mcp_unverified	72
+Ontario	Q1904	Ontario	manifest	72
+Avisawella	Q3537406	Avissawella	mcp_unverified	71
+Leeward Islands	Q1796551	Federal Colony of the Leeward Islands	manifest	70
+Alexandria	Q87	Alexandria	mcp_unverified	69
+Algiers	Q3561	Algiers	mcp_unverified	69
+Birmingham	Q2256	Birmingham	mcp_unverified	69
+Auckland	Q37100	Auckland	mcp_unverified	68
+Bentota	Q4890663	Bentota	mcp_reuse_variant	68
+Cameroons	Q1028835	British Cameroons	manifest	68
+Hongkong	Q1054923	British Hong Kong	mcp_unverified	68
+Manchuria	Q81126	Manchuria	mcp_unverified	68
+St. Helena	Q34497	Saint Helena	mcp_verified	68
+Mlanje	Q1865092	Mulanje	mcp_unverified	67
+U.S.A.	Q30	United States	mcp_unverified	67
+Haldummulla	Q5641318	Haldummulla	mcp_unverified	66
+Bristol	Q23154	Bristol	mcp_unverified	65
+Northern Territory	Q3235	Northern Territory	mcp_unverified	65
+Dundee	Q123709	Dundee	mcp_unverified	64
+Lisbon	Q597	Lisbon	mcp_unverified	64
+Nellore	Q61434	Nellore	mcp_unverified	63
+New Hebrides	Q752431	New Hebrides	manifest	63
+Point Pedro	Q2307889	Point Pedro	mcp_unverified	63
+Southern Nigeria	Q2062030	Southern Nigeria Protectorate	manifest	63
+Burmah	Q2376315	British rule in Burma	mcp_unverified	62
+Rajputana	Q3929733	Rajputana	mcp_unverified	62
+Angola	Q2826232	Portuguese Angola	mcp_unverified	61
+Johannesburg	Q34647	Johannesburg	mcp_verified	60
+Kuala Kangsar	Q1790832	Kuala Kangsar	mcp_verified	60
+Kudat	Q23041	Kudat	mcp_unverified	60
+Tunis	Q3572	Tunis	mcp_unverified	60
+Aberdeenshire	Q3290674	Aberdeenshire (historic county)	mcp_unverified	59
+Essex	Q23240	Essex	mcp_unverified	59
+Le Havre	Q42810	Le Havre	mcp_reuse_variant	59
+Malayan Peninsula	Q18758	Malay Peninsula	mcp_unverified	59
+Tangalla	Q598658	Tangalle	mcp_unverified	59
+Taiping	Q1011190	Taiping	mcp_unverified	58
+Tanganyika	Q158725	Tanganyika	manifest	58
+Bermuda	Q23635	Bermuda	manifest	57
+Dutch Guiana	Q7646305	Surinam (Dutch colony)	mcp_unverified	55
+Solomon Islands	Q13410267	British Solomon Islands	manifest	55
+Delhi	Q1353	Delhi	mcp_unverified	54
+Soudan	Q541455	Anglo-Egyptian Sudan	mcp_verified	54
+Wellington	Q23661	Wellington	mcp_unverified	54
+Allahabad	Q162442	Allahabad	mcp_unverified	53
+Manitoba	Q1948	Manitoba	mcp_verified	53
+Levuka	Q26692	Levuka	mcp_unverified	52
+British Columbia	Q1973	British Columbia	manifest_review	51
+Hull	Q128147	Kingston upon Hull	mcp_unverified	51
+Hyderabad	Q1240096	Hyderabad State	manifest	51
+Papua	Q530560	Territory of Papua	manifest	51
+Smyrna	Q35997	İzmir	mcp_unverified	51
+Argentine Republic	Q414	Argentina	mcp_unverified	50
+Cuddapah	Q30651	Kadapa	mcp_unverified	50
+Georgetown	Q10717	Georgetown	mcp_verified	50
+Surrey	Q23276	Surrey	mcp_unverified	50
+The Hague	Q36600	The Hague	mcp_unverified	50
+Trinidad and Tobago	Q116282722	Trinidad and Tobago	manifest	50
+Yorkshire	Q163	Yorkshire	mcp_unverified	50
+Suva	Q38807	Suva	mcp_unverified	49
+Copenhagen	Q1748	Copenhagen	mcp_unverified	48
+Newfoundland	Q2984260	Colony of Newfoundland	manifest_review	48
+Panadura	Q7129771	Panadura	mcp_unverified	48
+Krian	Q2674376	Kerian	mcp_unverified	47
+Kuala Selangor	Q3267302	Kuala Selangor	mcp_unverified	47
+Sussex	Q23346	Sussex	mcp_unverified	47
+British New Guinea	Q2645837	British New Guinea	manifest_review	46
+Munich	Q1726	Munich	mcp_unverified	46
+Dunedin	Q133073	Dunedin	mcp_unverified	45
+Kayts	Q6380719	Kayts	mcp_unverified	45
+Norfolk	Q23109	Norfolk	mcp_unverified	45
+Congo Free State	Q76048	Congo Free State	mcp_unverified	44
+Southern Rhodesia	Q750583	Southern Rhodesia Colony	manifest	44
+Tangalle	Q598658	Tangalle	mcp_unverified	44
+Berar	Q2983297	Berar Province	mcp_unverified	43
+Malabar coast	Q473181	Malabar Coast	mcp_unverified	43
+Agra	Q42941	Agra	mcp_unverified	41
+Finland	Q33	Finland	mcp_unverified	41
+Hanover	Q1715	Hanover	mcp_unverified	41
+Madrid	Q2807	Madrid	mcp_unverified	41
+Port Louis	Q3929	Port Louis	mcp_verified	41
+Accra	Q3761	Accra	mcp_verified	40
+Gippsland	Q1526531	Gippsland	mcp_unverified	40
+Lower Perak	Q2381489	Hilir Perak	mcp_unverified	40
+Negapatam	Q695585	Nagapattinam	mcp_unverified	40
+Netherlands Indies	Q188161	Dutch East Indies	mcp_unverified	40
+Nova Scotia	Q1952	Nova Scotia (Province)	manifest_review	40
+Port Darwin	Q11568	Darwin	mcp_unverified	40
+Taviuni	Q1138545	Taveuni	mcp_unverified	40

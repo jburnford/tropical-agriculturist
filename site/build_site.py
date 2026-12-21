@@ -10,7 +10,7 @@ Internet Archive scan beside the text, after https://jimclifford.ca/the_economis
 Reads articles/articles.jsonl (canonical records), articles/pages.tsv and output_v6/*/*/*.md (to find where
 each page turn falls inside an article's text). Writes only the built site; nothing in the repo changes.
 """
-import argparse, collections, csv, datetime, html, json, multiprocessing, pathlib, re, shutil, sys
+import argparse, collections, csv, datetime, gzip, html, json, multiprocessing, pathlib, re, shutil, sys
 
 from markdown_it import MarkdownIt
 
@@ -103,7 +103,8 @@ def page(base, title, body, scripts=(), head=""):
 </head><body>
 <header class="site"><a class="brand" href="{b}/"><i aria-hidden="true"></i><span>{SITE}
 <small>Colombo, 1881–1945</small></span></a>
-<nav aria-label="Site"><a href="{b}/">Issues</a><a href="{b}/search.html">Search</a><a href="{b}/about.html">About</a>
+<nav aria-label="Site"><a href="{b}/">Issues</a><a href="{b}/search.html">Search</a><a href="{b}/commodities.html">Commodities</a>
+<a href="{b}/places.html">Places</a><a href="{b}/about.html">About</a>
 <button class="mode" id="mode" type="button" aria-pressed="false">Dark mode</button></nav></header>
 {body}
 <script src="{b}/assets/mode.js"></script>{js}
@@ -265,6 +266,13 @@ def build_doc(doc):
         dl.append(f"<dt>As printed</dt><dd>{esc(re.sub(r'[*#]+', '', r['title']).strip())}</dd>")
         dl.append(f"<dt>Pages</dt><dd>scan {span(first+1, last+1)}" + (f" · printed {pp}" if pp else "")
                   + f" · {r['words']:,} words</dd>")
+        for kind, head in (("commodity", "Commodities"), ("place", "Places")):
+            ts = G["tags"].get(r["id"], {}).get(kind)
+            if ts:
+                chips = [f'<a href="{base}/{kind}/{slug}.html">{esc(lab)} <span>{n}</span></a>' for slug, lab, n in ts]
+                more = (f'<details class="more"><summary>+{len(chips) - 12} more</summary>{"".join(chips[12:])}</details>'
+                        if len(chips) > 14 else "".join(chips[12:]))
+                dl.append(f'<dt>{head}</dt><dd class="tags">{"".join(chips[:12])}{more}</dd>')
         dl.append(f'<dt>Cite as</dt><dd><div class="cite">{cite}</div></dd>')
         dl.append(f'<dt>Source</dt><dd><a href="https://archive.org/details/{r["ia_id"]}/page/n{first}/mode/1up">Internet Archive scan</a> · '
                   f'OCR: Chandra 2, <a href="{REPO}">tropical-agriculturist</a> · text not corrected by hand</dd>')
@@ -462,6 +470,17 @@ department heading before it and is the least reliable field.</p>
 <h2>Figures and tables</h2>
 <p class="warn">The OCR's figures are not checked. Tables are shown as the OCR read them, and columns can be
 shifted or merged: read prices, quantities and analyses from the scan.</p>
+<h2>Commodities and places</h2>
+<p>Each article lists the commodities and places it names. Commodities are matched against the
+<a href="https://github.com/jburnford/spark-drive-archive">Global Ghost Acres</a> commodity vocabulary, the same one
+the <a href="https://jimclifford.ca/the_economist/">Economist edition</a> uses, so a commodity has the same
+identifier in both. Places are matched against three reviewed tables of printed names linked to Wikidata: the
+Economist edition's growths, ports and markets; the Ceylon and imperial places of the Imperial Careers project; and
+the planting districts, provinces and towns this journal names most often. A place is shown by the name the journal
+prints, with the Wikidata label after it where that differs: “Ceylon (British Ceylon)”, “Calcutta (Kolkata
+district)”. A tag says a name is printed in the article; it is a finding aid, not a finding. Words are matched as
+printed, so “Victoria” the colony can be a Victoria of another kind, and a name the tables do not hold is not
+tagged at all: an estate, a village, “America”.</p>
 <h2>What is not here</h2>
 <p>Volumes 24, 25, 29, 36, 46 and 47 are not among the scans. Produce sales lists, brokers' reports, advertisements
 and the printed indexes are not treated as articles. The Supplement, which carried the <i>Agricultural Magazine</i>
@@ -495,8 +514,87 @@ in [tropical-agriculturist]({REPO}). The search index (Pagefind) is published be
 Page images are served by the Internet Archive.
 """, encoding="utf-8")
 
+    # ---- commodities and places
+    by_id = {r["id"]: r for r in flat}
+    T = {}                                   # (kind, tag id) -> {label, forms, arts: [(record, n)]}
+    tagf = ROOT / "site/tags/article_tags.tsv.gz"
+    art_tags = collections.defaultdict(lambda: collections.defaultdict(list))
+    if tagf.exists():
+        with gzip.open(tagf, "rt", encoding="utf-8") as f:
+            for t in csv.DictReader(f, delimiter="\t"):
+                r = by_id.get(t["id"])
+                if r is None:
+                    continue
+                e = T.setdefault((t["tag_type"], t["tag_id"]), {"label": t["label"], "forms": collections.Counter(), "arts": []})
+                e["arts"].append((r, int(t["n"])))
+                for fm in t["forms"].split("; "):
+                    e["forms"][fm] += 1
+    ADJ = re.compile(r"(ian|ean|ish|ese|can|ench|utch|man|ic|iss)s?$")
+    for (kind, tid), e in T.items():
+        e["slug"] = tid.replace(":", "-")
+        e["name"] = e["label"]
+        if kind == "place":                  # the name the journal prints, then Wikidata's where it differs
+            printed = next((fm for fm, _ in e["forms"].most_common() if not ADJ.search(fm)), None)
+            if printed and printed.lower() != e["label"].lower():
+                e["name"] = f'{printed} ({e["label"]})'
+        for r, n in e["arts"]:
+            art_tags[r["id"]][kind].append((e["slug"], e["name"], n))
+    for d in art_tags.values():
+        for k in d:
+            d[k].sort(key=lambda x: -x[2])
+
+    def art_li(r, n):
+        u = r["_u"]
+        return (f'<li><span><a href="{base}/a/{u["ikey"]}/{u["file"]}">{esc(u["title"])}</a></span>'
+                f'<span class="pg">{u["date"]}{" · " + str(n) + "×" if n > 1 else ""}</span></li>')
+
+    for kind, plural, noun in (("commodity", "commodities", "Commodities"), ("place", "places", "Places")):
+        es = sorted((e for (k, _), e in T.items() if k == kind), key=lambda e: (-len(e["arts"]), e["name"]))
+        (out / kind).mkdir(exist_ok=True)
+        lis = []
+        for e in es:
+            forms = ", ".join(fm for fm, _ in e["forms"].most_common(4))
+            lis.append(f'<li><a href="{base}/{kind}/{e["slug"]}.html">{esc(e["name"])}</a> '
+                       f'<span class="small">{len(e["arts"]):,} articles · {esc(forms)}</span></li>')
+            tid = e["slug"].replace("htc-", "htc:")
+            crumb = (f'<a href="{base}/{plural}.html">{noun}</a> · ' +
+                     (f'concept {tid} in the Global Ghost Acres vocabulary' if kind == "commodity" else
+                      f'<a href="https://www.wikidata.org/wiki/{tid}">Wikidata {tid}</a>'))
+            note = (f'<p class="small">{len(e["arts"]):,} articles print a name for this {kind}: '
+                    f'{esc(", ".join(f"{fm} ({c:,})" for fm, c in e["forms"].most_common(8)))}. '
+                    f'A name is a finding aid, not a finding: read the article.</p>')
+            years = collections.defaultdict(list)
+            for r, n in e["arts"]:
+                years[r["issue"][:4]].append((r, n))
+            if len(e["arts"]) <= 300:
+                body = "".join(f'<h2 class="sec">{y}</h2><ul class="plain toc">' + "".join(art_li(r, n) for r, n in years[y]) + "</ul>"
+                               for y in sorted(years))
+                body = f'<div class="toc">{body}</div>'
+            else:
+                (out / kind / e["slug"]).mkdir(exist_ok=True)
+                body = '<ul class="plain">' + "".join(
+                    f'<li><a href="{base}/{kind}/{e["slug"]}/{y}.html">{y}</a> <span class="small">{len(years[y]):,} articles</span></li>'
+                    for y in sorted(years)) + "</ul>"
+                ys = sorted(years)
+                for i, y in enumerate(ys):
+                    pv = f'← <a href="{ys[i-1]}.html">{ys[i-1]}</a>' if i else ""
+                    nx = f'<a href="{ys[i+1]}.html">{ys[i+1]}</a> →' if i + 1 < len(ys) else ""
+                    yb = (f'<main class="page"><p class="meta"><a href="{base}/{plural}.html">{noun}</a> · '
+                          f'<a href="{base}/{kind}/{e["slug"]}.html">{esc(e["name"])}</a></p><h1>{esc(e["name"])}, {y}</h1>'
+                          f'<p class="small">{len(years[y]):,} articles of {y} print a name for this {kind}; the number after a date is how often.</p>'
+                          f'<div class="toc"><ul class="plain toc">{"".join(art_li(r, n) for r, n in years[y])}</ul></div>'
+                          f'<div class="pager"><span>{pv}</span><span>{nx}</span></div></main>')
+                    (out / kind / e["slug"] / f"{y}.html").write_text(page(base, f'{e["name"]}, {y}', yb), encoding="utf-8")
+            (out / kind / f'{e["slug"]}.html').write_text(page(base, e["name"],
+                f'<main class="page"><p class="meta">{crumb}</p><h1>{esc(e["name"])}</h1>{note}{body}</main>'), encoding="utf-8")
+        body = (f'<main class="page"><h1>{noun}</h1>\n<p class="small">{len(es):,} {plural} named in the articles, most often named first, '
+                f'with the forms they are printed in.</p>\n<div class="search-box"><input type="search" id="filter" '
+                f'placeholder="Filter {plural}…" aria-label="Filter {plural}"></div>\n<ul class="plain filtered">{"".join(lis)}</ul></main>')
+        (out / f"{plural}.html").write_text(page(base, noun, body, [f"{base}/assets/filter.js"]), encoding="utf-8")
+    print(f"{len(T)} commodity and place pages", flush=True)
+
     # ---- article pages
-    G.update(base=base, out=out, by_doc=by_doc, folio=folio, maxpage=maxpage)
+    G.update(base=base, out=out, by_doc=by_doc, folio=folio, maxpage=maxpage, tags=art_tags)
     docs = sorted(by_doc, key=lambda d: -len(by_doc[d]))
     done = nomark = 0
     with multiprocessing.get_context("fork").Pool(a.jobs) as pool:
