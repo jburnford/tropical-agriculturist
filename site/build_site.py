@@ -104,7 +104,7 @@ def page(base, title, body, scripts=(), head=""):
 <header class="site"><a class="brand" href="{b}/"><i aria-hidden="true"></i><span>{SITE}
 <small>Colombo, 1881–1945</small></span></a>
 <nav aria-label="Site"><a href="{b}/">Issues</a><a href="{b}/search.html">Search</a><a href="{b}/commodities.html">Commodities</a>
-<a href="{b}/places.html">Places</a><a href="{b}/about.html">About</a>
+<a href="{b}/places.html">Places</a><a href="{b}/about.html">About</a><a href="https://jimclifford.ca/">jimclifford.ca</a>
 <button class="mode" id="mode" type="button" aria-pressed="false">Dark mode</button></nav></header>
 {body}
 <script src="{b}/assets/mode.js"></script>{js}
